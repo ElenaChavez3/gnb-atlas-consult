@@ -1,0 +1,119 @@
+{
+ "base_url": "/en/learning-resources/child-marriage-atlas/atlas/",
+ "language_code": "en",
+ "content": {
+  "splash": {
+   "heading": "<p>Every year, 12 million girls marry before the age of 18. Child marriage happens across countries, cultures and religions.</p>",
+   "introduction": "<p data-block-key=\"619bk\">This interactive tool provides child marriage data for every country in the world. You can explore the tool to understand the prevalence of child marriage globally, and find out what is being done to address it.</p>"
+  },
+  "framework": {
+   "child_marriage_prevalence": {
+    "title": "Child marriage prevalence rates",
+    "layers": {
+     "cm15": {
+      "title": "Girls married by 15 years (%)",
+      "tooltip": "Based on a percentage of women 20-24 years old who were first married or in union before they were 15 years old (UNICEF 2026). Based on Multiple Indicator Cluster Surveys (MICS), Demographic and Health Surveys (DHS) and other national surveys, and taken from the most recent years."
+     },
+     "cm18": {
+      "title": "Girls married by 18 years (%)",
+      "tooltip": "Based on a percentage of women 20-24 years old who were first married or in union before they were 15 years old (UNICEF 2026). Based on Multiple Indicator Cluster Surveys (MICS), Demographic and Health Surveys (DHS) and other national surveys, and taken from the most recent years."
+     },
+     "rcm15": {
+      "title": "Girls married by 15 years (%)",
+      "tooltip": "Child marriage data are drawn from UNICEF global databases, 2026, based on Multiple Indicator Cluster Surveys, Demographic and Health Surveys and other nationally representative surveys. Demographic data are from the United Nations Department of Economic and Social Affairs, Population Division, World Population Prospects 2024."
+     },
+     "rcm18": {
+      "title": "Girls married by 18 years (%)",
+      "tooltip": "Child marriage data are drawn from UNICEF global databases, 2026, based on Multiple Indicator Cluster Surveys, Demographic and Health Surveys and other nationally representative surveys. Demographic data are from the United Nations Department of Economic and Social Affairs, Population Division, World Population Prospects 2024."
+     },
+     "cmb": {
+      "title": "Top 20 Child Marriage prevalence and burden",
+      "tooltip": ""
+     }
+    }
+   },
+   "girls_not_brides_activity": {
+    "title": "<i>Girls Not Brides</i> Activity",
+    "layers": {
+     "members": {
+      "title": "Are there <i>Girls Not Brides</i> members?",
+      "tooltip": "<i>Girls Not Brides</i> members are civil society organisations committed to working together to end child marriage and support married girls. They work across sectors and range from small grassroots actors to large international organisations."
+     },
+     "np": {
+      "title": "Is there a <i>Girls Not Brides</i> National Partnership or coalition?",
+      "tooltip": "National Partnerships and coalitions are groups of <i>Girls Not Brides</i> members who believe in the power of collective action to end child marriage in their country."
+     },
+     "ns": {
+      "title": "Countries with a national strategy or plan",
+      "tooltip": "A national strategy is usually a high-level document outlining a vision for ending child marriage and direction for government action. A national plan of action is usually a more detailed document outlining the specific actions required to implement a strategy, setting out the structures, coordinating mechanisms, processes and roles involved, and may include detailed budgets and monitoring and evaluation frameworks."
+     }
+    }
+   },
+   "legal_context": {
+    "title": "Legal age of marriage",
+    "layers": {
+     "am": {
+      "title": "Age of marriage without consent or exceptions taken into account",
+      "tooltip": "The legal age of marriage is the minimum age at which a person is allowed by law to marry, either as a right or subject to parental, judicial or other forms of approval."
+     }
+    }
+   }
+  },
+  "top_20": {
+   "prevalence": {
+    "tab_title": "Under 18 Prevalence",
+    "title": "Top 20 countries with the highest prevalence rates of child marriage*",
+    "footer": "*Percentage of women 20-24 years old who were first married or in union before they were 18 years old. Source: UNICEF global databases 2025, based on Multiple Indicator Cluster Surveys (MICS), Demographic and Health Surveys (DHS), and other national surveys."
+   },
+   "burden": {
+    "tab_title": "Under 18 Burden",
+    "title": "Top 20 countries with the highest absolute numbers of child marriage*",
+    "footer": "Number of women 20-24 years old who were first married or in union before they were 18 years."
+   }
+  },
+  "country_section_titles": {
+   "issue": "What's the prevalence rate?",
+   "specific_drivers": "What drives child marriage in this country?",
+   "commitments": "What international, regional and national commitments has the country made?",
+   "government": "What is the government doing to address child marriage?",
+   "legal_framework": "What is the minimum legal framework around marriage?",
+   "np_and_members": "National partnerships, coalitions and members",
+   "sources": "Sources"
+  },
+  "microcopy": {
+   "back_to_website": "Back to our website",
+   "sidebar_footer": "Data supplied by <strong>UNICEF</strong>",
+   "close_panel": "Close panel",
+   "no_data": "No data",
+   "country_search_placeholder": "Select country",
+   "child_marriage_burden_15_label": "Child marriage burden at 15",
+   "child_marriage_burden_18_label": "Child marriage burden at 18",
+   "no_data_message": "No data",
+   "country_data_tab_label": "Country Data",
+   "regional_data_tab_label": "Regional Data",
+   "prevalence_data_viz_heading": "Prevalence Rates",
+   "other_stats_table_heading": "Other Key Stats",
+   "view_full_country_profile_button_label": "View full profile",
+   "country_stats_preview_labels": {
+    "cm15_L1": "Child Marriage",
+    "cm15_L2": "by age 15",
+    "cm18_L1": "Child Marriage",
+    "cm18_L2": "by age 18",
+    "members_L1": "Girls Not Brides",
+    "members_L2": "Members",
+    "ns_L1": "Has national",
+    "ns_L2": "strategy or plan",
+    "np_L1": "Has national",
+    "np_L2": "partnership or coalition",
+    "am": "Age of marriage without consent or exceptions taken into account"
+   },
+   "legend_text": {
+    "legend_title": "Selected Data Layers",
+    "has_ns": "Has a national strategy or plan",
+    "developing_ns": "Developing a national strategy or plan",
+    "has_partnership": "Has a Girls Not Brides National Partnership",
+    "has_coalition": "Has a Girls Not Brides National Colalition"
+   }
+  }
+ }
+}

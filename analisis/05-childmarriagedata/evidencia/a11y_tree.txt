@@ -1,0 +1,226 @@
+[RootWebArea] The Child Marriage Data Portal {focused=True}
+  [link] SKIP TO MAIN CONTENT 
+    "SKIP TO MAIN CONTENT"
+  [image]  
+  [banner]  
+    [navigation] Primary 
+      [list]  
+        [listitem]  {level=1}
+          [link] THE CHILD MARRIAGEDATA PORTAL 
+            "THE CHILD MARRIAGE"
+            "DATA PORTAL"
+        [listitem]  {level=1}
+          [list]  
+            [listitem]  {level=2}
+              [link] HOME 
+                "HOME"
+            [listitem]  {level=2}
+              [link] GLOBAL TRENDS & SDG PROGRESS 
+                "GLOBAL TRENDS & SDG PROGRESS"
+            [listitem]  {level=2}
+              [link] COUNTRY PROFILES 
+                "COUNTRY PROFILES"
+            [listitem]  {level=2}
+              [link] DATA CENTRE & RESOURCES 
+                "DATA CENTRE & RESOURCES"
+            [listitem]  {level=2}
+              [link] STORIES 
+                "STORIES"
+  [main]  
+    [sectionheader]  
+      [heading] THE CHILD MARRIAGE DATA PORTAL {level=1}
+        "THE CHILD MARRIAGE DATA PORTAL"
+      [paragraph]  
+        "EVERY 3 SECONDS 
+A GIRL GETS MARRIED 
+SOMEWHERE IN THE WORLD"
+      [link] Scroll 
+        "Scroll"
+        [image]  
+    [group]  
+      [paragraph]  
+        "GLOBAL TRENDS & SDG PROGRESS"
+      [heading] THE GLOBAL RACE TO END CHILD MARRIAGE {level=2}
+        "THE GLOBAL RACE TO END CHILD MARRIAGE"
+    [paragraph]  
+      "Ending child marriage by 2030 is a target embedded in the Sustainable Development Goals. How far have countries progressed towards this target? And how much remains to be achieved?"
+    [link] Explore the trends 
+      [image]  
+      "Explore the trends"
+    [heading] WHERE DOES CHILD MARRIAGE OCCUR, AND WHAT IS THE IMPACT ON GIRLS? {level=2}
+      "WHERE DOES CHILD MARRIAGE OCCUR, AND WHAT IS THE IMPACT ON GIRLS?"
+    [paragraph]  
+      "Marriage before the age of 18 is a fundamental violation of human rights. Today, this practice threatens the lives, well-being and futures of millions of girls around the world."
+    [paragraph]  
+      "IN THE PAST 25 YEARS, 68 MILLION MARRIAGES HAVE BEEN AVERTED"
+    [paragraph]  
+      "Although the full impact of the pandemic is yet to be measured, modelled estimates show an increase risk beginning in 2020, offsetting the declining trend."
+    [paragraph]  
+      "INDIA ALONE ACCOUNTS FOR ONE THIRD OF THE WORLD'S CHILD BRIDES"
+    [paragraph]  
+      "Number of girls and women first married or in union before age 18, by country"
+    [button] About the data {invalid=false}
+      "About the data"
+      [image]  
+    [paragraph]  
+      "IN FRAGILE COUNTRIES, CHILD MARRIAGE IS NEARLY 2 TIMES MORE COMMON"
+    [paragraph]  
+      "Percentage of women aged 20 to 24 years who were first married or in union before age 18, worldwide and in countries with high levels of institutional and social fragility"
+    [button] About the data {invalid=false}
+      "About the data"
+      [image]  
+    [paragraph]  
+      "EARLY PREGNANCY IS CLOSELY TIED TO CHILD MARRIAGE"
+    [paragraph]  
+      "Most childbearing (76%) among girls under age 18 occurs within the context of marriage, illustrating that child marriage is a major pathway towards early pregnancy."
+    [button] About the data {invalid=false}
+      "About the data"
+      [image]  
+    [paragraph]  
+      "WHEN GIRLS MARRY, THEY RARELY REMAIN IN SCHOOL"
+    [paragraph]  
+      "Percentage distribution of adolescent girls aged 15 to 17 years currently married or in union, by schooling status"
+    [button] About the data {invalid=false}
+      "About the data"
+      [image]  
+    [paragraph]  
+      "ACROSS ALL REGIONS, THE GAP IN CHILD MARRIAGE PREVALENCE BETWEEN THE RICHEST AND POOREST HOUSEHOLDS HAS WIDENED"
+    [paragraph]  
+      "Percentage of women aged 20 to 24 years who were first married or in union before age 18, by region and by wealth quintile"
+    [button] About the data {invalid=false}
+      "About the data"
+      [image]  
+    [paragraph]  
+      "IMPACTS FROM THE POLYCRISIS ELEVATE THE RISK OF CHILD MARRIAGE"
+    [paragraph]  
+      "Public-health crises, armed conflicts and climate change all contribute to a more precarious world in which families may seek 'refuge' for their girls in marriage."
+    [button] About the data {invalid=false}
+      "About the data"
+      [image]  
+    [button] Previous slide {disabled=True,invalid=false}
+      [image]  
+      [paragraph]  
+        "Previous slide"
+    [status]  {atomic=True,invalid=false,live=polite}
+      "1"
+      "/"
+      "7"
+    [button] Next slide {invalid=false}
+      [image]  
+      [paragraph]  
+        "Next slide"
+    [group]  
+      [paragraph]  
+        "COUNTRY PROFILES"
+      [heading] WHERE DOES CHILD MARRIAGE OCCUR? {level=2}
+        "WHERE DOES CHILD MARRIAGE OCCUR?"
+    [paragraph]  
+      "Countries face different challenges in ending the practice and have varying rates of success. Explore the main indicators associated with child marriage in any country or region."
+    [link] Check country status 
+      [image]  
+      "Check country status"
+    [heading] STORIES {level=2}
+      "STORIES"
+    [article]  
+      [group]  
+        [heading] FROM DATA TO ACTION: A NEW GLOBAL DAY AGAINST CHILD MARRIAGE {level=2}
+          [link] FROM DATA TO ACTION: A NEW GLOBAL DAY AGAINST CHILD MARRIAGE 
+            "FROM DATA TO ACTION: A NEW GLOBAL DAY AGAINST CHILD MARRIAGE"
+      [paragraph]  
+        "To mark the first International Day for the Elimination of Child, Early and Forced Marriage, we explore why data matter for ending child marriage and share three ways to use the Child Marriage Data Portal to turn evidence into action."
+    [article]  
+      [group]  
+        [heading] WELCOME TO THE CHILD MARRIAGE DATA PORTAL {level=2}
+          [link] WELCOME TO THE CHILD MARRIAGE DATA PORTAL 
+            "WELCOME TO THE CHILD MARRIAGE DATA PORTAL"
+      [paragraph]  
+        "Child marriage robs girls of agency and bodily autonomy, often undermining their emotional, sexual and reproductive health. Data have the power to accelerate progress in ending this harmful practice by 2030, as called for in the Sustainable Development Goals. Read a brief overview of the Child Marriage Data Portal: its purpose, content and features. "
+    [paragraph]  
+      "View all stories and posts about child marriage"
+    [link] Go to Stories 
+      [image]  
+      "Go to Stories"
+  [contentinfo]  
+    [group]  
+      [heading] DATA CENTRE & RESOURCES {level=2}
+        "DATA CENTRE & RESOURCES"
+      [heading] DOWNLOAD THE DATA {level=3}
+        "DOWNLOAD THE DATA"
+    [paragraph]  
+      "Download datasets featuring global, regional and national data and explore resources, including the latest publications, articles and tools relevant to child marriage monitoring."
+    [link] Go to Data Centre 
+      [image]  
+      "Go to Data Centre"
+    [group]  
+      [heading] ABOUT US {level=2}
+        "ABOUT US"
+      [heading] THE MECHANISM {level=3}
+        "THE MECHANISM"
+    [paragraph]  
+      "The Child Marriage Monitoring Mechanism relies on the power of data to accelerate progress in ending child marriage by 2030, as called for in the Sustainable Development Goals."
+    [link] More About Us 
+      [image]  
+      "More About Us"
+    [group]  
+      [heading] SUBSCRIBE {level=2}
+        "SUBSCRIBE"
+      [heading] NEWSLETTER {level=3}
+        "NEWSLETTER"
+    [paragraph]  
+      "Enter your email to stay up to date on the latest child marriage data."
+    [link] Subscribe 
+      [image]  
+      "Subscribe"
+    [paragraph]  
+      "THE CHILD"
+      "MARRIAGE"
+      "DATA PORTAL"
+    [navigation] Footer Navigation 
+      [list]  
+        [listitem]  {level=1}
+          [link] Home 
+            "Home"
+        [listitem]  {level=1}
+          [link] Global Trends & SDG Progress 
+            "Global Trends & SDG Progress"
+        [listitem]  {level=1}
+          [link] Country Profiles 
+            "Country Profiles"
+        [listitem]  {level=1}
+          [link] Data Centre & Resources 
+            "Data Centre & Resources"
+        [listitem]  {level=1}
+          [link] Stories 
+            "Stories"
+        [listitem]  {level=1}
+          [link] About Us 
+            "About Us"
+        [listitem]  {level=1}
+          [link] FAQs 
+            "FAQs"
+        [listitem]  {level=1}
+          [link] Contact 
+            "Contact"
+    [link] X (formerly known as Twitter) 
+      "X (formerly known as Twitter)"
+    [paragraph]  
+      "Write us: "
+    [paragraph]  
+      [link] childmarriagemonitoring@unicef.org 
+        "childmarriagemonitoring@unicef.org"
+    [paragraph]  
+      " "
+    [paragraph]  
+      "This initiative is generously supported by the governments of Belgium, Canada, Italy, the Netherlands, Norway, the United Kingdom and the United States, the European Union and Zonta International."
+    [paragraph]  
+      "Except where otherwise noted, content on this site is licensed under a Creative Commons Attribution-NonCommercial 3.0 IGO license."
+    [paragraph]  
+      "Photos courtesy of UNICEF."
+    [paragraph]  
+      [link] Legal Info 
+        "Legal Info"
+      [LineBreak] 
+ 
+        [InlineTextBox] 
+ 
+      "UNICEF, 2026."

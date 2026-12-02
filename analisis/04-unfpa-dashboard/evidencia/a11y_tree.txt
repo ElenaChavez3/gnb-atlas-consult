@@ -1,0 +1,1911 @@
+[RootWebArea] World Population Dashboard | United Nations Population Fund {focused=True}
+  [link] Skip to main content 
+    "Skip to main content"
+  [banner]  
+    [link] EN 
+      "EN"
+    " "
+    [link] ES 
+      "ES"
+    " "
+    [link] FR 
+      "FR"
+    " "
+    [link] AR 
+      "AR"
+    [link] UNFPA United Nations Population Fund  desc=Home
+      [image] UNFPA 
+      " "
+      "United Nations"
+      [LineBreak] 
+ 
+        [InlineTextBox] 
+ 
+      "Population Fund"
+    [navigation]  
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Who we are 
+            "Who we are"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] What we do 
+            "What we do"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Where we work 
+            "Where we work"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Emergencies 
+            "Emergencies"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Latest 
+            "Latest"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Data 
+            "Data"
+    [button] Search {invalid=false}
+      [image] icon-srch 
+      [image] Close 
+    [link] Donate 
+      "Donate"
+    [navigation] Main navigation 
+      [heading] Main navigation {level=2}
+        "Main navigation"
+      [image] Who we are  desc=Who we are
+      [paragraph]  
+        "UNFPA, the United Nations Population Fund, is the sexual and reproductive health agency of the UN."
+      [heading] About us {level=3}
+        [link] About us 
+          "About us"
+      [link] Our mission 
+        "Our mission"
+      [heading] How we work {level=3}
+        [link] How we work 
+          "How we work"
+      "Executing our vision"
+      [link] Strategic plan 
+        "Strategic plan"
+      " "
+      [link] Innovation 
+        "Innovation"
+      " "
+      [link] Supply chain 
+        "Supply chain"
+      " "
+      [link] Partnerships 
+        "Partnerships"
+      " "
+      [link] South-South cooperation 
+        "South-South cooperation"
+      "Holding ourselves accountable"
+      [link] Transparency 
+        "Transparency"
+      " "
+      [link] Evaluation 
+        "Evaluation"
+      " "
+      [link] Audit and Investigation 
+        "Audit and Investigation"
+      " "
+      [link] Protection from Sexual Exploitation, Sexual Abuse and Sexual Harassment 
+        "Protection from Sexual Exploitation, Sexual Abuse and Sexual Harassment"
+      " "
+      [link] Corporate environmental responsibility at UNFPA 
+        "Corporate environmental responsibility at UNFPA"
+      " "
+      [link] Policies and Procedures Manual 
+        "Policies and Procedures Manual"
+      [heading] Leaders and Advocates {level=3}
+        [link] Leaders and Advocates 
+          "Leaders and Advocates"
+      [link] Executive Leadership 
+        "Executive Leadership"
+      " "
+      [link] Executive Board 
+        "Executive Board"
+      " "
+      [link] Goodwill Ambassadors and Patron 
+        "Goodwill Ambassadors and Patron"
+      [heading] Funding and impact {level=3}
+        [link] Funding and impact 
+          "Funding and impact"
+      [link] Donor portal 
+        "Donor portal"
+      " "
+      [link] Results portal 
+        "Results portal"
+      " "
+      [link] Programme expenses 
+        "Programme expenses"
+      " "
+      [link] Annual report 
+        "Annual report"
+      [image] What we do  desc=What we do
+      [paragraph]  
+        "UNFPA works to uphold the rights and choices of women, girls and young people across more than 150 countries. Our aim is to ensure that every pregnancy is wanted, every childbirth is safe, and every young person can fulfil their potential."
+      [heading] Ending unmet need for family planning {level=3}
+        [link] Ending unmet need for family planning 
+          "Ending unmet need for family planning"
+      [link] Adolescent pregnancy 
+        "Adolescent pregnancy"
+      " "
+      [link] Comprehensive sexuality education 
+        "Comprehensive sexuality education"
+      " "
+      [link] Family planning 
+        "Family planning"
+      " "
+      [link] Sexual and reproductive health 
+        "Sexual and reproductive health"
+      [heading] Ending maternal mortality {level=3}
+        [link] Ending maternal mortality 
+          "Ending maternal mortality"
+      [link] Maternal health 
+        "Maternal health"
+      " "
+      [link] Midwifery 
+        "Midwifery"
+      " "
+      [link] Obstetric fistula 
+        "Obstetric fistula"
+      [heading] Ending gender-based violence and harmful practices {level=3}
+        [link] Ending gender-based violence and harmful practices 
+          "Ending gender-based violence and harmful practices"
+      [link] Child marriage 
+        "Child marriage"
+      " "
+      [link] Female genital mutilation 
+        "Female genital mutilation"
+      " "
+      [link] Gender-based violence 
+        "Gender-based violence"
+      " "
+      [link] Son preference 
+        "Son preference"
+      [heading] Responding to population matters {level=3}
+        [link] Responding to population matters 
+          "Responding to population matters"
+      [link] Census 
+        "Census"
+      " "
+      [link] Civil registration and vital statistics 
+        "Civil registration and vital statistics"
+      " "
+      [link] Climate change 
+        "Climate change"
+      " "
+      [link] Demographic changes 
+        "Demographic changes"
+      [heading] Ensuring rights and choices for all {level=3}
+        [link] Ensuring rights and choices for all 
+          "Ensuring rights and choices for all"
+      [link] Engaging men and boys 
+        "Engaging men and boys"
+      " "
+      [link] Gender equality 
+        "Gender equality"
+      " "
+      [link] HIV 
+        "HIV"
+      " "
+      [link] Human rights 
+        "Human rights"
+      " "
+      [link] LGBTQIA+ 
+        "LGBTQIA+"
+      " "
+      [link] Menstrual health 
+        "Menstrual health"
+      " "
+      [link] Peacebuilding 
+        "Peacebuilding"
+      " "
+      [link] Persons with disabilities 
+        "Persons with disabilities"
+      " "
+      [link] People of African descent 
+        "People of African descent"
+      " "
+      [link] Adolescents and young people 
+        "Adolescents and young people"
+      [image] Where we work  desc=Where we work
+      [paragraph]  
+        "We work with partners in more than 150 countries to provide access to a wide range of sexual and reproductive health services."
+      [heading] Where we work {level=3}
+        [link] Where we work 
+          "Where we work"
+      [link] Worldwide 
+        "Worldwide"
+      [heading] Regions {level=3}
+        [link] Regions 
+          "Regions"
+      [link] Arab States 
+        "Arab States"
+      " "
+      [link] Asia & the Pacific 
+        "Asia & the Pacific"
+      " "
+      [link] East & Southern Africa 
+        "East & Southern Africa"
+      " "
+      [link] Eastern Europe & Central Asia 
+        "Eastern Europe & Central Asia"
+      " "
+      [link] Latin America & the Caribbean 
+        "Latin America & the Caribbean"
+      " "
+      [link] West & Central Africa 
+        "West & Central Africa"
+      [heading] Headquarter Offices {level=3}
+        [link] Headquarter Offices 
+          "Headquarter Offices"
+      [heading] Sub-Regional Offices {level=3}
+        [link] Sub-Regional Offices 
+          "Sub-Regional Offices"
+      [heading] Representation Offices {level=3}
+        [link] Representation Offices 
+          "Representation Offices"
+      [image] Emergencies  desc=Emergencies
+      [paragraph]  
+        "UNFPA is on the ground before, during and after crises, working closely with partners to ensure sexual and reproductive health needs are not overlooked."
+      [heading] Emergencies {level=3}
+        [link] Emergencies 
+          "Emergencies"
+      [link] Afghanistan 
+        "Afghanistan"
+      " "
+      [link] Chad 
+        "Chad"
+      " "
+      [link] Cox's Bazar, Bangladesh 
+        "Cox's Bazar, Bangladesh"
+      " "
+      [link] Democratic Republic of the Congo 
+        "Democratic Republic of the Congo"
+      " "
+      [link] Ethiopia 
+        "Ethiopia"
+      " "
+      [link] Haiti 
+        "Haiti"
+      " "
+      [link] Lebanon 
+        "Lebanon"
+      " "
+      [link] Middle East 
+        "Middle East"
+      " "
+      [link] Myanmar 
+        "Myanmar"
+      " "
+      [link] Occupied Palestinian Territory 
+        "Occupied Palestinian Territory"
+      " "
+      [link] South Sudan 
+        "South Sudan"
+      " "
+      [link] Sudan 
+        "Sudan"
+      " "
+      [link] Syrian Arab Republic 
+        "Syrian Arab Republic"
+      " "
+      [link] Ukraine 
+        "Ukraine"
+      " "
+      [link] Venezuela 
+        "Venezuela"
+      " "
+      [link] Yemen 
+        "Yemen"
+      [image] Latest  desc=Latest
+      [paragraph]  
+        "Explore news, stories, publications and multimedia from our work around the world."
+      [heading] Latest {level=3}
+        [link] Latest 
+          "Latest"
+      [link] Multimedia 
+        "Multimedia"
+      " "
+      [link] News stories 
+        "News stories"
+      " "
+      [link] Campaigns and interactives 
+        "Campaigns and interactives"
+      " "
+      [link] Publications 
+        "Publications"
+      " "
+      [link] Media 
+        "Media"
+      " "
+      [link] Statements 
+        "Statements"
+      " "
+      [link] Events 
+        "Events"
+      " "
+      [link] Explainers 
+        "Explainers"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Home 
+            "Home"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Who we are 
+            "Who we are"
+          " "
+          [link] Next 
+            [image] Next 
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] What we do 
+            "What we do"
+          " "
+          [link] Next 
+            [image] Next 
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Where we work 
+            "Where we work"
+          " "
+          [link] Next 
+            [image] Next 
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Emergencies 
+            "Emergencies"
+          " "
+          [link] Next 
+            [image] Next 
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Latest 
+            "Latest"
+          " "
+          [link] Next 
+            [image] Next 
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Data 
+            "Data"
+      [link] Donate Donate 
+        "Donate"
+        [image] Donate 
+      "Languages"
+      " "
+      [link] EN 
+        "EN"
+      " "
+      [link] ES 
+        "ES"
+      " "
+      [link] FR 
+        "FR"
+      " "
+      [link] AR 
+        "AR"
+      [image] Go back 
+      " "
+      "Go back"
+      [link] Who we are 
+        "Who we are"
+      [link] About us 
+        "About us"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Our mission 
+            "Our mission"
+      [link] How we work 
+        "How we work"
+      "Executing our vision"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Strategic plan 
+            "Strategic plan"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Innovation 
+            "Innovation"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Supply chain 
+            "Supply chain"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Partnerships 
+            "Partnerships"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] South-South cooperation 
+            "South-South cooperation"
+      "Holding ourselves accountable"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Transparency 
+            "Transparency"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Evaluation 
+            "Evaluation"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Audit and Investigation 
+            "Audit and Investigation"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Protection from Sexual Exploitation, Sexual Abuse and Sexual Harassment 
+            "Protection from Sexual Exploitation, Sexual Abuse and Sexual Harassment"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Corporate environmental responsibility at UNFPA 
+            "Corporate environmental responsibility at UNFPA"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Policies and Procedures Manual 
+            "Policies and Procedures Manual"
+      [link] Leaders and Advocates 
+        "Leaders and Advocates"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Executive Leadership 
+            "Executive Leadership"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Executive Board 
+            "Executive Board"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Goodwill Ambassadors and Patron 
+            "Goodwill Ambassadors and Patron"
+      [link] Funding and impact 
+        "Funding and impact"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Donor portal 
+            "Donor portal"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Results portal 
+            "Results portal"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Programme expenses 
+            "Programme expenses"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Annual report 
+            "Annual report"
+      [link] Donate Donate 
+        "Donate"
+        [image] Donate 
+      [image] Go back 
+      " "
+      "Go back"
+      [link] What we do 
+        "What we do"
+      "Ending unmet need for family planning"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Adolescent pregnancy 
+            "Adolescent pregnancy"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Comprehensive sexuality education 
+            "Comprehensive sexuality education"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Family planning 
+            "Family planning"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Sexual and reproductive health 
+            "Sexual and reproductive health"
+      "Ending maternal mortality"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Maternal health 
+            "Maternal health"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Midwifery 
+            "Midwifery"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Obstetric fistula 
+            "Obstetric fistula"
+      "Ending gender-based violence and harmful practices"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Child marriage 
+            "Child marriage"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Female genital mutilation 
+            "Female genital mutilation"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Gender-based violence 
+            "Gender-based violence"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Son preference 
+            "Son preference"
+      "Responding to population matters"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Census 
+            "Census"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Civil registration and vital statistics 
+            "Civil registration and vital statistics"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Climate change 
+            "Climate change"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Demographic changes 
+            "Demographic changes"
+      "Ensuring rights and choices for all"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Engaging men and boys 
+            "Engaging men and boys"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Gender equality 
+            "Gender equality"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] HIV 
+            "HIV"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Human rights 
+            "Human rights"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] LGBTQIA+ 
+            "LGBTQIA+"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Menstrual health 
+            "Menstrual health"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Peacebuilding 
+            "Peacebuilding"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Persons with disabilities 
+            "Persons with disabilities"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] People of African descent 
+            "People of African descent"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Adolescents and young people 
+            "Adolescents and young people"
+      [link] Donate Donate 
+        "Donate"
+        [image] Donate 
+      [image] Go back 
+      " "
+      "Go back"
+      [link] Where we work 
+        "Where we work"
+      [link] Where we work 
+        "Where we work"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Worldwide 
+            "Worldwide"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Regions 
+            "Regions"
+          [list]  
+            [listitem]  {level=2}
+              [ListMarker] ◦  
+              [link] Arab States 
+                "Arab States"
+            [listitem]  {level=2}
+              [ListMarker] ◦  
+              [link] Asia & the Pacific 
+                "Asia & the Pacific"
+            [listitem]  {level=2}
+              [ListMarker] ◦  
+              [link] East & Southern Africa 
+                "East & Southern Africa"
+            [listitem]  {level=2}
+              [ListMarker] ◦  
+              [link] Eastern Europe & Central Asia 
+                "Eastern Europe & Central Asia"
+            [listitem]  {level=2}
+              [ListMarker] ◦  
+              [link] Latin America & the Caribbean 
+                "Latin America & the Caribbean"
+            [listitem]  {level=2}
+              [ListMarker] ◦  
+              [link] West & Central Africa 
+                "West & Central Africa"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Headquarter Offices 
+            "Headquarter Offices"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Sub-Regional Offices 
+            "Sub-Regional Offices"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Representation Offices 
+            "Representation Offices"
+      [link] Donate Donate 
+        "Donate"
+        [image] Donate 
+      [image] Go back 
+      " "
+      "Go back"
+      [link] Emergencies 
+        "Emergencies"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Afghanistan 
+            "Afghanistan"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Chad 
+            "Chad"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Cox's Bazar, Bangladesh 
+            "Cox's Bazar, Bangladesh"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Democratic Republic of the Congo 
+            "Democratic Republic of the Congo"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Ethiopia 
+            "Ethiopia"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Haiti 
+            "Haiti"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Lebanon 
+            "Lebanon"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Middle East 
+            "Middle East"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Myanmar 
+            "Myanmar"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Occupied Palestinian Territory 
+            "Occupied Palestinian Territory"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] South Sudan 
+            "South Sudan"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Sudan 
+            "Sudan"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Syrian Arab Republic 
+            "Syrian Arab Republic"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Ukraine 
+            "Ukraine"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Venezuela 
+            "Venezuela"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Yemen 
+            "Yemen"
+      [link] Donate Donate 
+        "Donate"
+        [image] Donate 
+      [image] Go back 
+      " "
+      "Go back"
+      [link] Latest 
+        "Latest"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Multimedia 
+            "Multimedia"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] News stories 
+            "News stories"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Campaigns and interactives 
+            "Campaigns and interactives"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Publications 
+            "Publications"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Media 
+            "Media"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Statements 
+            "Statements"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Events 
+            "Events"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Explainers 
+            "Explainers"
+      [link] Donate Donate 
+        "Donate"
+        [image] Donate 
+  [form]  
+    [searchbox]  {editable=plaintext,invalid=false}
+  [list]  
+    [listitem]  {level=1}
+      [link] Country Pages 
+      [heading] Country Pages {level=2}
+        "Country Pages"
+      [list]  
+        [listitem]  {level=2}
+          [heading] Asia & the Pacific {level=3}
+            "Asia & the Pacific"
+        [listitem]  {level=2}
+          [link] Afghanistan 
+            "Afghanistan"
+        [listitem]  {level=2}
+          [link] Bangladesh 
+            "Bangladesh"
+        [listitem]  {level=2}
+          [link] Bhutan 
+            "Bhutan"
+        [listitem]  {level=2}
+          [link] Cambodia 
+            "Cambodia"
+        [listitem]  {level=2}
+          [link] China 
+            "China"
+        [listitem]  {level=2}
+          [link] India 
+            "India"
+        [listitem]  {level=2}
+          [link] Indonesia 
+            "Indonesia"
+        [listitem]  {level=2}
+          [link] Iran, Islamic Republic of 
+            "Iran, Islamic Republic of"
+        [listitem]  {level=2}
+          [link] Lao People's Democratic Republic 
+            "Lao People's Democratic Republic"
+        [listitem]  {level=2}
+          [link] Malaysia 
+            "Malaysia"
+        [listitem]  {level=2}
+          [link] Maldives 
+            "Maldives"
+        [listitem]  {level=2}
+          [link] Mongolia 
+            "Mongolia"
+        [listitem]  {level=2}
+          [link] Myanmar 
+            "Myanmar"
+        [listitem]  {level=2}
+          [link] Nepal 
+            "Nepal"
+        [listitem]  {level=2}
+          [link] Pakistan 
+            "Pakistan"
+        [listitem]  {level=2}
+          [link] Papua New Guinea 
+            "Papua New Guinea"
+        [listitem]  {level=2}
+          [link] Philippines 
+            "Philippines"
+        [listitem]  {level=2}
+          [link] Sri Lanka 
+            "Sri Lanka"
+        [listitem]  {level=2}
+          [link] Thailand 
+            "Thailand"
+        [listitem]  {level=2}
+          [link] Timor-Leste 
+            "Timor-Leste"
+        [listitem]  {level=2}
+          [link] Viet Nam 
+            "Viet Nam"
+        [listitem]  {level=2}
+          [heading] Eastern Europe & Central Asia {level=3}
+            "Eastern Europe & Central Asia"
+        [listitem]  {level=2}
+          [link] Albania 
+            "Albania"
+        [listitem]  {level=2}
+          [link] Armenia 
+            "Armenia"
+        [listitem]  {level=2}
+          [link] Azerbaijan 
+            "Azerbaijan"
+        [listitem]  {level=2}
+          [link] Belarus 
+            "Belarus"
+        [listitem]  {level=2}
+          [link] Bosnia and Herzegovina 
+            "Bosnia and Herzegovina"
+        [listitem]  {level=2}
+          [link] Georgia 
+            "Georgia"
+        [listitem]  {level=2}
+          [link] Kazakhstan 
+            "Kazakhstan"
+        [listitem]  {level=2}
+          [link] Kosovo Office 
+            "Kosovo Office"
+        [listitem]  {level=2}
+          [link] Kyrgyzstan 
+            "Kyrgyzstan"
+        [listitem]  {level=2}
+          [link] Moldova, Republic of 
+            "Moldova, Republic of"
+        [listitem]  {level=2}
+          [link] North Macedonia 
+            "North Macedonia"
+        [listitem]  {level=2}
+          [link] Serbia 
+            "Serbia"
+        [listitem]  {level=2}
+          [link] Tajikistan 
+            "Tajikistan"
+        [listitem]  {level=2}
+          [link] Türkiye 
+            "Türkiye"
+        [listitem]  {level=2}
+          [link] Turkmenistan 
+            "Turkmenistan"
+        [listitem]  {level=2}
+          [link] Ukraine 
+            "Ukraine"
+        [listitem]  {level=2}
+          [link] Uzbekistan 
+            "Uzbekistan"
+        [listitem]  {level=2}
+          [heading] Arab States {level=3}
+            "Arab States"
+        [listitem]  {level=2}
+          [link] Algeria 
+            "Algeria"
+        [listitem]  {level=2}
+          [link] Djibouti 
+            "Djibouti"
+        [listitem]  {level=2}
+          [link] Egypt 
+            "Egypt"
+        [listitem]  {level=2}
+          [link] Iraq 
+            "Iraq"
+        [listitem]  {level=2}
+          [link] Jordan 
+            "Jordan"
+        [listitem]  {level=2}
+          [link] Lebanon 
+            "Lebanon"
+        [listitem]  {level=2}
+          [link] Libya 
+            "Libya"
+        [listitem]  {level=2}
+          [link] Morocco 
+            "Morocco"
+        [listitem]  {level=2}
+          [link] Oman 
+            "Oman"
+        [listitem]  {level=2}
+          [link] Palestine 
+            "Palestine"
+        [listitem]  {level=2}
+          [link] Somalia 
+            "Somalia"
+        [listitem]  {level=2}
+          [link] Sudan 
+            "Sudan"
+        [listitem]  {level=2}
+          [link] Syrian Arab Republic 
+            "Syrian Arab Republic"
+        [listitem]  {level=2}
+          [link] Tunisia 
+            "Tunisia"
+        [listitem]  {level=2}
+          [link] Yemen 
+            "Yemen"
+        [listitem]  {level=2}
+          [heading] East & Southern Africa {level=3}
+            "East & Southern Africa"
+        [listitem]  {level=2}
+          [link] Angola 
+            "Angola"
+        [listitem]  {level=2}
+          [link] Botswana 
+            "Botswana"
+        [listitem]  {level=2}
+          [link] Burundi 
+            "Burundi"
+        [listitem]  {level=2}
+          [link] Comoros 
+            "Comoros"
+        [listitem]  {level=2}
+          [link] Congo, the Democratic Republic of the 
+            "Congo, the Democratic Republic of the"
+        [listitem]  {level=2}
+          [link] Eritrea 
+            "Eritrea"
+        [listitem]  {level=2}
+          [link] Eswatini 
+            "Eswatini"
+        [listitem]  {level=2}
+          [link] Ethiopia 
+            "Ethiopia"
+        [listitem]  {level=2}
+          [link] Kenya 
+            "Kenya"
+        [listitem]  {level=2}
+          [link] Lesotho 
+            "Lesotho"
+        [listitem]  {level=2}
+          [link] Madagascar 
+            "Madagascar"
+        [listitem]  {level=2}
+          [link] Malawi 
+            "Malawi"
+        [listitem]  {level=2}
+          [link] Mauritius 
+            "Mauritius"
+        [listitem]  {level=2}
+          [link] Mozambique 
+            "Mozambique"
+        [listitem]  {level=2}
+          [link] Namibia 
+            "Namibia"
+        [listitem]  {level=2}
+          [link] Rwanda 
+            "Rwanda"
+        [listitem]  {level=2}
+          [link] Seychelles 
+            "Seychelles"
+        [listitem]  {level=2}
+          [link] South Africa 
+            "South Africa"
+        [listitem]  {level=2}
+          [link] South Sudan 
+            "South Sudan"
+        [listitem]  {level=2}
+          [link] Tanzania, United Republic of 
+            "Tanzania, United Republic of"
+        [listitem]  {level=2}
+          [link] Uganda 
+            "Uganda"
+        [listitem]  {level=2}
+          [link] Zambia 
+            "Zambia"
+        [listitem]  {level=2}
+          [link] Zimbabwe 
+            "Zimbabwe"
+        [listitem]  {level=2}
+          [heading] Latin America & the Caribbean {level=3}
+            "Latin America & the Caribbean"
+        [listitem]  {level=2}
+          [link] Argentina 
+            "Argentina"
+        [listitem]  {level=2}
+          [link] Bolivia, Plurinational State of 
+            "Bolivia, Plurinational State of"
+        [listitem]  {level=2}
+          [link] Brazil 
+            "Brazil"
+        [listitem]  {level=2}
+          [link] Chile 
+            "Chile"
+        [listitem]  {level=2}
+          [link] Colombia 
+            "Colombia"
+        [listitem]  {level=2}
+          [link] Costa Rica 
+            "Costa Rica"
+        [listitem]  {level=2}
+          [link] Cuba 
+            "Cuba"
+        [listitem]  {level=2}
+          [link] Dominican Republic 
+            "Dominican Republic"
+        [listitem]  {level=2}
+          [link] Ecuador 
+            "Ecuador"
+        [listitem]  {level=2}
+          [link] El Salvador 
+            "El Salvador"
+        [listitem]  {level=2}
+          [link] Guatemala 
+            "Guatemala"
+        [listitem]  {level=2}
+          [link] Haiti 
+            "Haiti"
+        [listitem]  {level=2}
+          [link] Honduras 
+            "Honduras"
+        [listitem]  {level=2}
+          [link] Mexico 
+            "Mexico"
+        [listitem]  {level=2}
+          [link] Nicaragua 
+            "Nicaragua"
+        [listitem]  {level=2}
+          [link] Panama 
+            "Panama"
+        [listitem]  {level=2}
+          [link] Paraguay 
+            "Paraguay"
+        [listitem]  {level=2}
+          [link] Peru 
+            "Peru"
+        [listitem]  {level=2}
+          [link] Uruguay 
+            "Uruguay"
+        [listitem]  {level=2}
+          [link] Venezuela, Bolivarian Republic of 
+            "Venezuela, Bolivarian Republic of"
+        [listitem]  {level=2}
+          [link] Caribbean (multi-country) 
+            "Caribbean (multi-country)"
+        [listitem]  {level=2}
+          [heading] West & Central Africa {level=3}
+            "West & Central Africa"
+        [listitem]  {level=2}
+          [link] Benin 
+            "Benin"
+        [listitem]  {level=2}
+          [link] Burkina Faso 
+            "Burkina Faso"
+        [listitem]  {level=2}
+          [link] Cabo Verde 
+            "Cabo Verde"
+        [listitem]  {level=2}
+          [link] Cameroon 
+            "Cameroon"
+        [listitem]  {level=2}
+          [link] Central African Republic 
+            "Central African Republic"
+        [listitem]  {level=2}
+          [link] Chad 
+            "Chad"
+        [listitem]  {level=2}
+          [link] Congo 
+            "Congo"
+        [listitem]  {level=2}
+          [link] Côte d'Ivoire 
+            "Côte d'Ivoire"
+        [listitem]  {level=2}
+          [link] Equatorial Guinea 
+            "Equatorial Guinea"
+        [listitem]  {level=2}
+          [link] Gabon 
+            "Gabon"
+        [listitem]  {level=2}
+          [link] Gambia 
+            "Gambia"
+        [listitem]  {level=2}
+          [link] Ghana 
+            "Ghana"
+        [listitem]  {level=2}
+          [link] Guinea 
+            "Guinea"
+        [listitem]  {level=2}
+          [link] Guinea-Bissau 
+            "Guinea-Bissau"
+        [listitem]  {level=2}
+          [link] Liberia 
+            "Liberia"
+        [listitem]  {level=2}
+          [link] Mali 
+            "Mali"
+        [listitem]  {level=2}
+          [link] Mauritania 
+            "Mauritania"
+        [listitem]  {level=2}
+          [link] Niger 
+            "Niger"
+        [listitem]  {level=2}
+          [link] Nigeria 
+            "Nigeria"
+        [listitem]  {level=2}
+          [link] Sao Tome and Principe 
+            "Sao Tome and Principe"
+        [listitem]  {level=2}
+          [link] Senegal 
+            "Senegal"
+        [listitem]  {level=2}
+          [link] Sierra Leone 
+            "Sierra Leone"
+        [listitem]  {level=2}
+          [link] Togo 
+            "Togo"
+    [listitem]  {level=1}
+      [link] Transparency Portal 
+      [heading] Transparency Portal > {level=2}
+        [link] Transparency Portal > 
+          "Transparency Portal >"
+      [list]  
+        [listitem]  {level=2}
+          [link] Results 
+            "Results"
+        [listitem]  {level=2}
+          [link] Programme Expenses 
+            "Programme Expenses"
+        [listitem]  {level=2}
+          [link] Donor Contributions 
+            "Donor Contributions"
+        [listitem]  {level=2}
+          [link] Annual Report 
+            "Annual Report"
+    [listitem]  {level=1}
+      [link] Population data 
+      [heading] Population data > {level=2}
+        [button] Population data > 
+          "Population data >"
+      [list]  
+        [listitem]  {level=2}
+          [link] FGM Dashboard 
+            "FGM Dashboard"
+        [listitem]  {level=2}
+          [link] World Population Dashboard 
+            "World Population Dashboard"
+        [listitem]  {level=2}
+          [link] Adolescent and Youth Dashboard 
+            "Adolescent and Youth Dashboard"
+        [listitem]  {level=2}
+          [link] Midwifery Dashboard 
+            "Midwifery Dashboard"
+        [listitem]  {level=2}
+          [link] Demographic Dividend Dashboard 
+            "Demographic Dividend Dashboard"
+        [listitem]  {level=2}
+          [link] Intimate Partner Violence Dashboard 
+            "Intimate Partner Violence Dashboard"
+    [listitem]  {level=1}
+      [link] Emergencies 
+      [heading] Emergencies > {level=2}
+        [link] Emergencies > 
+          "Emergencies >"
+  [list]  
+    [listitem]  {level=1}
+      [ListMarker] •  
+      [link] Home 
+        "Home"
+    [listitem]  {level=1}
+      [ListMarker] •  
+      [link] Data 
+        "Data"
+    [listitem]  {level=1}
+      [ListMarker] •  
+      "World Population Dashboard"
+  [heading] World Population Dashboard {level=1}
+    "World Population Dashboard"
+  [image] World Population Dashboard  desc=World Population Dashboard
+  [paragraph]  
+    "The World Population Dashboard showcases global population data, including fertility rate, gender parity in school enrolment, information on sexual and reproductive health, and much more. Together, these data shine a light on the health and rights of people around the world, especially women and young people. The numbers here come from UNFPA and fellow UN agencies, and are updated annually."
+  [heading] Browse by country {level=2}
+    "Browse by country"
+  [button] Select region, country or territory {invalid=false}
+    "Select region, country or territory"
+  "Click on a country or territory or select from drop down list"
+  [heading] View country indicators {level=2}
+    "View country indicators"
+  [list]  
+    [listitem]  {level=1}
+      [LayoutTable]  
+        [button] Population {invalid=false}
+          "Population"
+      [list]  
+        [listitem]  {level=2}
+          [radio] Total population in millions, 2025 {checked=true,invalid=false}
+          [insertion]  
+          [LabelText]  
+            "Total population in millions, 2025"
+        [listitem]  {level=2}
+          [radio] Population annual doubling time, years, 2025 {checked=false,invalid=false}
+          [insertion]  
+          [LabelText]  
+            "Population annual doubling time, years, 2025"
+        [listitem]  {level=2}
+          [radio] Population aged 0-14, per cent, 2025 {checked=false,invalid=false}
+          [insertion]  
+          [LabelText]  
+            "Population aged 0-14, per cent, 2025"
+        [listitem]  {level=2}
+          [radio] Total fertility rate, per woman, 2025 {checked=false,invalid=false}
+          [insertion]  
+          [LabelText]  
+            "Total fertility rate, per woman, 2025"
+        [listitem]  {level=2}
+          [radio] Life expectancy at birth, years, 2025 {checked=false,invalid=false}
+          [insertion]  
+          [LabelText]  
+            "Life expectancy at birth, years, 2025"
+        [listitem]  {level=2}
+          "Close"
+    [listitem]  {level=1}
+      [LayoutTable]  
+        [button] Sexual and Reproductive Health {invalid=false}
+          "Sexual and Reproductive Health"
+    [listitem]  {level=1}
+      [LayoutTable]  
+        [button] Family Planning {invalid=false}
+          "Family Planning"
+    [listitem]  {level=1}
+      [LayoutTable]  
+        [button] Education {invalid=false}
+          "Education"
+    [listitem]  {level=1}
+      [LayoutTable]  
+        [button] Gender, Rights, and Human Capital {invalid=false}
+          "Gender, Rights, and Human Capital"
+    [listitem]  {level=1}
+      [LayoutTable]  
+        [button] Harmful Practices {invalid=false}
+          "Harmful Practices"
+  [heading] Total population in millions, 2025 {level=2}
+    "Total population in millions, 2025"
+  [image]   desc=Created with Raphaël 2.1.0
+  [SvgRoot]   desc=Created with Raphaël 2.1.0
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+    [graphics-symbol]  
+  "Higher"
+  "Lower"
+  [paragraph]  
+    "A dispute exists between the Governments of Argentina and the United Kingdom of Great Britain and Northern Ireland concerning sovereignty over the Falkland Islands (Malvinas)."
+    [LineBreak] 
+ 
+      [InlineTextBox] 
+ 
+    "The boundaries and names shown and the designations used on this map do not imply official endorsement or acceptance by the United Nations."
+  [heading] World {level=3}
+    [button] World {invalid=false}
+      "World"
+  [heading] More Developed Regions {level=3}
+    [button] More Developed Regions {invalid=false}
+      "More Developed Regions"
+  [heading] Less Developed Regions {level=3}
+    [button] Less Developed Regions {invalid=false}
+      "Less Developed Regions"
+  [heading] Least Developed Regions {level=3}
+    [button] Least Developed Regions {invalid=false}
+      "Least Developed Regions"
+  [heading] Population {level=3}
+    "Population"
+  "Population, by age group, per cent"
+  [generic] A chart. 
+    [SvgRoot] A chart. 
+      "24.2%"
+      "65.7%"
+    [generic] A tabular representation of the data in the chart. 
+      [table]  
+        [rowgroup]  
+          [row]  
+            [columnheader] Sector {readonly=False,required=False}
+              "Sector"
+            [columnheader] Percentage {readonly=False,required=False}
+              "Percentage"
+        [row]  
+          [cell] Population aged 0-14, per cent, 2025 
+            "Population aged 0-14, per cent, 2025"
+          [cell] 24 
+            "24"
+        [row]  
+          [cell] Population aged 15-64, per cent, 2025 
+            "Population aged 15-64, per cent, 2025"
+          [cell] 65 
+            "65"
+        [row]  
+          [cell] Population aged 65 and older, per cent, 2025 
+            "Population aged 65 and older, per cent, 2025"
+          [cell] 10 
+            "10"
+  [list]  
+    [listitem]  {level=1}
+      [image] Orange legend icon 
+      " "
+      "Population aged 0-14"
+    [listitem]  {level=1}
+      [image] Green legend icon 
+      " "
+      "Population aged 15-64"
+    [listitem]  {level=1}
+      [image] Violet legend icon 
+      " "
+      "Population aged 65+"
+  "Total population in millions, 2025:"
+  "8,232"
+  "Population annual doubling time, years, 2025:"
+  "82"
+  "Population aged 0-14, per cent, 2025:"
+  "24"
+  "Population aged 10-19, per cent, 2025:"
+  "16"
+  "Population aged 10-24, per cent, 2025:"
+  "24"
+  "Population aged 15-64, per cent, 2025:"
+  "65"
+  "Population aged 65 and older, per cent, 2025:"
+  "10"
+  "Total fertility rate, per woman, 2025:"
+  "2.2"
+  "Life expectancy at birth, years, 2025, male:"
+  "71"
+  "Life expectancy at birth, years, 2025, female:"
+  "76"
+  [heading] Sexual and Reproductive Health {level=3}
+    "Sexual and Reproductive Health"
+  "Births attended by skilled health personnel, per cent, 2004-2024"
+  [superscript]  
+  [generic] A chart. 
+    [SvgRoot] A chart. 
+      "13%"
+      "87%"
+    [generic] A tabular representation of the data in the chart. 
+      [table]  
+        [rowgroup]  
+          [row]  
+            [columnheader] Sector {readonly=False,required=False}
+              "Sector"
+            [columnheader] Percentage {readonly=False,required=False}
+              "Percentage"
+        [row]  
+          [cell]  
+          [cell] 87 
+            "87"
+        [row]  
+          [cell]  
+          [cell] 13 
+            "13"
+  [list]  
+    [listitem]  {level=1}
+      [image] Orange legend icon 
+      " "
+      "Births attended by skilled health personnel"
+    [listitem]  {level=1}
+      [image] Violet legend icon 
+      " "
+      "Births not attended by skilled health personnel"
+  "Maternal mortality ratio (deaths per 100,000 live births)"
+  [superscript]  
+    "a"
+  ", 2023:"
+  "197"
+  "Births attended by skilled health personnel, per cent, 2004-2024:"
+  "87"
+  "Range of MMR uncertainty (UI 80%), Lower estimate, 2023:"
+  "174"
+  "Range of MMR uncertainty (UI 80%), Upper estimate, 2023:"
+  "234"
+  "Laws and regulations that guarantee access to sexual and reproductive health care, information and education, percent, 2022:"
+  "76"
+  "Number of new HIV infections, all ages, per 1,000 uninfected population, 2023:"
+  "0.2"
+  "Universal health coverage (UHC) service coverage index, 2021:"
+  "68"
+  [heading] Family Planning {level=3}
+    "Family Planning"
+  "Proportion of demand satisfied with modern methods, women aged 15-49, per cent, 2025"
+  [generic] A chart. 
+    [image] A chart. 
+    [generic] A tabular representation of the data in the chart. 
+      [table]  
+        [rowgroup]  
+          [row]  
+            [columnheader] Sector {readonly=False,required=False}
+              "Sector"
+            [columnheader] Percentage {readonly=False,required=False}
+              "Percentage"
+        [row]  
+          [cell]  
+          [cell] 77 
+            "77"
+  [list]  
+    [listitem]  {level=1}
+      [image] Green legend icon 
+      " "
+      "Modern method "
+      " "
+      "77%"
+  "Contraceptive prevalence rate women aged 15-49, any method, per cent, 2025"
+  "All women:"
+  "49"
+  "Married or in union women:"
+  "64"
+  "Contraceptive prevalence rate women aged 15-49, modern method, per cent, 2025"
+  "All women:"
+  "44"
+  "Married or in union women:"
+  "58"
+  "Unmet need for family planning rate women aged 15-49, per cent, 2025"
+  "All women:"
+  "8"
+  "Married or in union women:"
+  "11"
+  "Proportion of demand satisfied with modern methods, women aged 15-49, per cent, 2025:"
+  "77"
+  [heading] Education {level=3}
+    "Education"
+  "Total net enrolment rate, percent"
+  [generic] A chart. 
+    [SvgRoot] A chart. 
+      "Primary"
+      "Education"
+      "Lower"
+      "Secondary"
+      "Education"
+      "Upper"
+      "Secondary"
+      "Education"
+      "90"
+      "84"
+      "67"
+    [generic] A tabular representation of the data in the chart. 
+      [table]  
+        [rowgroup]  
+          [row]  
+            [columnheader] label {readonly=False,required=False}
+              "label"
+            [columnheader] value {readonly=False,required=False}
+              "value"
+        [row]  
+          [cell] Primary Education 
+            "Primary Education"
+          [cell] 90.10 
+            "90.10"
+        [row]  
+          [cell] Lower Secondary Education 
+            "Lower Secondary Education"
+          [cell] 84.40 
+            "84.40"
+        [row]  
+          [cell] Upper Secondary Education 
+            "Upper Secondary Education"
+          [cell] 67.10 
+            "67.10"
+  "Total net enrolment rate, primary education, percent, 2017-2024:"
+  "90.1"
+  "Total net enrolment rate, lower secondary education, percent, 2017-2024:"
+  "84.4"
+  "Total net enrolment rate, upper secondary education, percent, 2017-2024:"
+  "67.1"
+  "Gender parity index, total net enrolment rate, primary education, 2017-2024:"
+  "1"
+  "Gender parity index, total net enrolment rate, lower secondary education, 2017-2024:"
+  "1"
+  "Gender parity index, total net enrolment rate, upper secondary education, 2017-2024:"
+  "1"
+  [heading] Gender, Rights, and Human Capital {level=3}
+    "Gender, Rights, and Human Capital"
+  "Decision making on sexual and reproductive health and reproductive rights, percent, 2007-2024"
+  [superscript]  
+  ":"
+  "56"
+  "Adolescent birth rate per 1,000 girls aged 15-19, 2001-2024:"
+  "38"
+  "Intimate partner violence, past 12 months, percent, 2018"
+  [superscript]  
+  ":"
+  "13"
+  "Decision making on women's own health care, percent, 2007-2024"
+  [superscript]  
+  ":"
+  "75"
+  "Decision making on contraceptive use, percent, 2007-2024"
+  [superscript]  
+  ":"
+  "88"
+  "Decision making on sexual intercourse, percent, 2007-2024"
+  [superscript]  
+  ":"
+  "75"
+  [heading] Harmful Practices {level=3}
+    "Harmful Practices"
+  "Child marriage by age 18, percent, 2006-2024:"
+  "19"
+  "Female genital mutilation prevalence among women aged 15-49, percent, 2004-2023:"
+  "-"
+  [form]  
+    [button] Save to PDF {invalid=false}
+  [link] Download DOWNLOAD GLOBAL DATA 
+    [image] Download 
+    "DOWNLOAD GLOBAL DATA"
+  "Technical notes and sources"
+  [button] Share on Facebook {invalid=false}
+    "Share on Facebook"
+    [image] facebook 
+  [button] Share on X {invalid=false}
+    "Share on X"
+  [button] Close video 
+    [image] Close 
+  [contentinfo]  
+    [link] UNFPA 
+      [image] UNFPA  desc=UNFPA
+    [paragraph]  
+      "The United Nations Population Fund is the UN's sexual and reproductive health agency. Our mission is to deliver a world where every pregnancy is wanted, every childbirth is safe and every young person's potential is fulfilled."
+    [navigation] Learn more footer menus 
+      [heading] Learn more footer menus {level=2}
+        "Learn more footer menus"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          "Learn more"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] About us 
+            "About us"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Where we work 
+            "Where we work"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Executive leadership 
+            "Executive leadership"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Funding and impact 
+            "Funding and impact"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Transparency 
+            "Transparency"
+    [navigation] Go beyond footer menus 
+      [heading] Go beyond footer menus {level=2}
+        "Go beyond footer menus"
+      [list]  
+        [listitem]  {level=1}
+          [ListMarker] •  
+          "Get involved"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Contact 
+            "Contact"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Donate 
+            "Donate"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Jobs 
+            "Jobs"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Media 
+            "Media"
+        [listitem]  {level=1}
+          [ListMarker] •  
+          [link] Report wrongdoing 
+            "Report wrongdoing"
+    [paragraph]  
+      "Keep in touch"
+    [paragraph]  
+      "Follow us on social media"
+    [link] Facebook 
+      [image] Facebook 
+    [link] X 
+    [link] YouTube 
+      [image] YouTube 
+    " "
+    [link] Instagram 
+      [image] Instagram 
+    " "
+    [link] Linkedin 
+      [image] Linkedin 
+    [paragraph]  
+      "Subscribe to our newsletter"
+    [form]  
+      [LabelText]  
+        "Email"
+      [textbox] Email {editable=plaintext,invalid=false,multiline=False,readonly=False,required=True}
+      [button] Subscribe {invalid=false}
+        "Subscribe"
+    [paragraph]  
+      "© All rights reserved 2026."
+    [list]  
+      [listitem]  {level=1}
+        [ListMarker] •  
+        [link] Terms of Use 
+          "Terms of Use"
+      [listitem]  {level=1}
+        [ListMarker] •  
+        "|"
+      [listitem]  {level=1}
+        [ListMarker] •  
+        [link] UNFPA Privacy Notice 
+          "UNFPA Privacy Notice"
+      [listitem]  {level=1}
+        [ListMarker] •  
+        "|"
+      [listitem]  {level=1}
+        [ListMarker] •  
+        [link] Privacy Settings 
+          "Privacy Settings"
+      [listitem]  {level=1}
+        [ListMarker] •  
+        "|"
+      [listitem]  {level=1}
+        [ListMarker] •  
+        [link] Sitemap 
+          "Sitemap"
+  [complementary]  
+    [dialog] Privacy Information {focused=True,modal=True} desc=We use optional analytics and performance cookies to understand site usage and support our work.  You’re always in control of your data and can adjust your settings whenever you like. For more information see our cookie notice
+      [image] UNPFA logo 
+      [button] Select language {hasPopup=listbox,invalid=false}
+      [heading] Privacy Information {level=2}
+        "Privacy Information"
+      [paragraph]  
+        "We use optional analytics and performance cookies to understand site usage and support our work.  You’re always in control of your data and can adjust your settings whenever you like."
+      [LineBreak] 
+ 
+        [InlineTextBox] 
+ 
+      [paragraph]  
+        "For more information see our "
+        [link] cookie notice 
+          "cookie notice"
+      [LineBreak] 
+ 
+        [InlineTextBox] 
+ 
+      [button] Read more {expanded=False,invalid=false}
+        "Read more"
+      [button] More Information 
+        "More Information"
+      [button] OK {invalid=false}
+        "OK"

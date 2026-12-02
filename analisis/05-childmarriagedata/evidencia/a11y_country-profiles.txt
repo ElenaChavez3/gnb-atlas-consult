@@ -1,0 +1,144 @@
+- document:
+  - link "Skip to main content":
+    - /url: "#main"
+  - img
+  - banner:
+    - navigation "Primary":
+      - list:
+        - listitem:
+          - link "The Child Marriage Data Portal":
+            - /url: /
+        - listitem:
+          - list:
+            - listitem:
+              - link "Home":
+                - /url: /
+            - listitem:
+              - link "Global trends & SDG progress":
+                - /url: /global-trends/
+            - listitem:
+              - link "Country profiles":
+                - /url: /country-profiles/
+            - listitem:
+              - link "Data centre & resources":
+                - /url: /data-centre/
+            - listitem:
+              - link "Stories":
+                - /url: /blog/
+  - main:
+    - heading "Where does child marriage occur?" [level=1]
+    - text: Select a country Country
+    - button "Country":
+      - img
+    - combobox "Country"
+    - img
+    - paragraph: Drag to rotate the map
+    - paragraph: This map does not reflect a position by UNICEF on the legal status of any country or territory or the delimitation of any frontiers.
+    - heading "Browse by Country Region" [level=2]
+    - link "Eastern Africa":
+      - /url: /country-profiles/eastern-africa
+    - link "Middle Africa":
+      - /url: /country-profiles/middle-africa
+    - link "Northern Africa":
+      - /url: /country-profiles/northern-africa
+    - link "Southern Africa":
+      - /url: /country-profiles/southern-africa
+    - link "Western Africa":
+      - /url: /country-profiles/western-africa
+    - link "Central America":
+      - /url: /country-profiles/central-america
+    - link "Northern America":
+      - /url: /country-profiles/northern-america
+    - link "South America":
+      - /url: /country-profiles/south-america
+    - link "Caribbean":
+      - /url: /country-profiles/caribbean
+    - link "Central Asia":
+      - /url: /country-profiles/central-asia
+    - link "Eastern Asia":
+      - /url: /country-profiles/eastern-asia
+    - link "South-Eastern Asia":
+      - /url: /country-profiles/south-eastern-asia
+    - link "Southern Asia":
+      - /url: /country-profiles/southern-asia
+    - link "Western Asia":
+      - /url: /country-profiles/western-asia
+    - link "Australia and New Zealand":
+      - /url: /country-profiles/australia-and-new-zealand
+    - link "Melanesia":
+      - /url: /country-profiles/melanesia
+    - link "Micronesia":
+      - /url: /country-profiles/micronesia
+    - link "Polynesia":
+      - /url: /country-profiles/polynesia
+    - link "Eastern Europe":
+      - /url: /country-profiles/eastern-europe
+    - link "Northern Europe":
+      - /url: /country-profiles/northern-europe
+    - link "Southern Europe":
+      - /url: /country-profiles/southern-europe
+    - link "Western Europe":
+      - /url: /country-profiles/western-europe
+  - contentinfo:
+    - heading "Data Centre & Resources" [level=2]
+    - heading "Download the data" [level=3]
+    - paragraph: Download datasets featuring global, regional and national data and explore resources, including the latest publications, articles and tools relevant to child marriage monitoring.
+    - link "Go to Data Centre":
+      - /url: /data-centre/
+      - img
+      - text: Go to Data Centre
+    - heading "About Us" [level=2]
+    - heading "The Mechanism" [level=3]
+    - paragraph: The Child Marriage Monitoring Mechanism relies on the power of data to accelerate progress in ending child marriage by 2030, as called for in the Sustainable Development Goals.
+    - link "More About Us":
+      - /url: /about/
+      - img
+      - text: More About Us
+    - heading "Subscribe" [level=2]
+    - heading "Newsletter" [level=3]
+    - paragraph: Enter your email to stay up to date on the latest child marriage data.
+    - link "Subscribe":
+      - /url: https://s0mjq.mjt.lu/wgt/s0mjq/xtzx/form?c=b3fd8300
+      - img
+      - text: Subscribe
+    - paragraph: The Child Marriage Data Portal
+    - navigation "Footer Navigation":
+      - list:
+        - listitem:
+          - link "Home":
+            - /url: /
+        - listitem:
+          - link "Global trends & SDG progress":
+            - /url: /global-trends/
+        - listitem:
+          - link "Country profiles":
+            - /url: /country-profiles/
+        - listitem:
+          - link "Data centre & resources":
+            - /url: /data-centre/
+        - listitem:
+          - link "Stories":
+            - /url: /blog/
+        - listitem:
+          - link "About us":
+            - /url: /about/
+        - listitem:
+          - link "FAQs":
+            - /url: /about/#faqs
+        - listitem:
+          - link "Contact":
+            - /url: /contact/
+    - link "X (formerly known as Twitter)":
+      - /url: https://twitter.com/CMM_Mechanism
+    - paragraph: "Write us:"
+    - paragraph:
+      - link "childmarriagemonitoring@unicef.org":
+        - /url: mailto:childmarriagemonitoring@unicef.org
+    - paragraph
+    - paragraph: This initiative is generously supported by the governments of Belgium, Canada, Italy, the Netherlands, Norway, the United Kingdom and the United States, the European Union and Zonta International.
+    - paragraph: Except where otherwise noted, content on this site is licensed under a Creative Commons Attribution-NonCommercial 3.0 IGO license.
+    - paragraph: Photos courtesy of UNICEF.
+    - paragraph:
+      - link "Legal Info":
+        - /url: https://www.unicef.org/legal
+      - text: UNICEF, 2026.

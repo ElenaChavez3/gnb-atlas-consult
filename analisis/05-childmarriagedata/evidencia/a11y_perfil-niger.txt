@@ -1,0 +1,225 @@
+- document:
+  - link "Skip to main content":
+    - /url: "#main"
+  - img
+  - navigation:
+    - navigation:
+      - list:
+        - listitem:
+          - link "Back to Country Profiles":
+            - /url: /country-profiles/
+            - img
+            - text: Back to Country Profiles
+        - listitem:
+          - link "The Child Marriage Data Portal":
+            - /url: /
+        - listitem
+  - main:
+    - paragraph: Western Africa
+    - heading "Niger" [level=1]
+    - img
+    - paragraph: Absolute number
+    - paragraph: Prevalence
+    - strong: 2.6 million
+    - paragraph:
+      - strong: "Married by 15:"
+      - text: Number of girls and women (left) and percentage of women 20-24 years (right) married before age 15
+    - text: 28%
+    - strong: 5.5 million
+    - paragraph:
+      - strong: "Married by 18:"
+      - text: Number of girls and women (left) and percentage of women 20-24 years (right) married before age 18
+    - text: 76%
+    - paragraph: Prevalence of child marriage
+    - img
+    - list:
+      - listitem: Niger
+      - listitem:
+        - img
+        - text: Western Africa
+    - paragraph: The line chart shows the prevalence of child marriage (before age 18) in Niger and Western Africa from 1987 to 2025.
+    - paragraph: In Niger, 85% of girls in 1987 married before age 18, compared with 76% in 2012, which is the latest available value.
+    - paragraph: In Western Africa, the prevalence was 41% in 2000 and was 32% in 2025.
+    - group:
+      - text: Show data table
+      - img
+    - button "About the data":
+      - text: About the data
+      - img
+    - button "Options":
+      - text: Options
+      - img
+    - region
+    - link "Compare with other countries":
+      - /url: "#compare"
+      - img
+      - text: Compare with other countries
+    - paragraph: Niger
+    - heading "Child Marriage Prevalence" [level=2]
+    - paragraph: Residence
+    - img
+    - list:
+      - listitem: Rural
+      - listitem: Urban
+    - paragraph: Wealth
+    - img
+    - list:
+      - listitem: Poorest
+      - listitem: Second
+      - listitem: Middle
+      - listitem: Fourth
+      - listitem: Richest
+    - paragraph: Education
+    - img
+    - list:
+      - listitem: No schooling
+      - listitem: Primary education
+      - listitem: Secondary or higher
+    - button "About the data":
+      - text: About the data
+      - img
+    - button "Options":
+      - text: Options
+      - img
+    - region
+    - group:
+      - text: Show Residence data table
+      - img
+    - group:
+      - text: Show Wealth data table
+      - img
+    - group:
+      - text: Show Education data table
+      - img
+    - paragraph: Compare regions of Niger
+    - heading "Understand differences inside the country" [level=2]
+    - paragraph: Levels of child marriage vary across different parts of Niger. See the range of values within the country, and explore the chart for details.
+    - paragraph: Prevalence of child marriage
+    - img:
+      - button "2012"
+    - img: 47% 82% 73% 89% 33% 76% 75% 87%
+    - paragraph: Region with no data
+    - paragraph: "2012"
+    - paragraph: Prevalence of child marriage in each region of Niger in 2012
+    - text: 0% 100%
+    - paragraph: This map does not reflect a position by UNICEF on the legal status of any country or territory or the delimitation of any frontiers.
+    - paragraph: The map shows the prevalence of child marriage (before age 18) across Niger. Data refer to 2012, the latest year with available data.
+    - paragraph: The practice is most common in Maradi (89%), Zinder (87%), Diffa (82%), and Tahoua (76%).
+    - group:
+      - text: Show data table
+      - img
+    - button "About the data":
+      - text: About the data
+      - img
+    - button "Options":
+      - text: Options
+      - img
+    - region
+    - heading "The lives of child brides" [level=2]
+    - tablist:
+      - tab "Education" [selected]:
+        - img
+        - text: Education
+      - tab "Early childbearing":
+        - img
+        - text: Early childbearing
+      - tab "Employment":
+        - img
+        - text: Employment
+      - tab "Autonomy":
+        - img
+        - text: Autonomy
+      - tab "Violence":
+        - img
+        - text: Violence
+    - tabpanel "Education":
+      - paragraph: Education
+      - paragraph: Marrying in childhood often means the end of a girl's education.
+      - heading "Percentage of adolescent girls aged 15 to 17 years who are in school, by child marriage status" [level=3]
+      - list:
+        - listitem: In school
+      - 'img "Bar chart: Percentage of adolescent girls aged 15 to 17 years who are in school, by child marriage status"':
+        - img: 0 20 40 60 80 100 Currently married or inunion Never married or inunion
+      - button "Options":
+        - text: Options
+        - img
+      - region
+      - paragraph: In Niger, 0.6% of married girls aged 15-17 are in school, compared with 38% of girls who have never been married.
+      - group:
+        - text: Show data table
+        - img
+    - paragraph: Compare countries
+    - heading "How does Niger compare to other countries?" [level=2]
+    - paragraph: Prevalence of child marriage
+    - img
+    - button "About the data":
+      - text: About the data
+      - img
+    - button "Options":
+      - text: Options
+      - img
+    - region
+    - paragraph: The line chart shows the prevalence of child marriage (before age 18) in Niger from 1987 to 2012.
+    - paragraph: In Niger, 85% of girls in 1987 married before age 18, compared with 76% in 2012, which is the latest available value.
+    - group:
+      - text: Show data table
+      - img
+    - list:
+      - listitem:
+        - text: Country
+        - button "Country" [disabled]
+        - combobox "Country" [disabled]: Niger
+      - listitem:
+        - text: Country
+        - button "Country"
+        - combobox "Country"
+        - button "Country":
+          - img
+      - listitem:
+        - text: Country
+        - button "Country"
+        - combobox "Country"
+        - button "Country":
+          - img
+    - tablist:
+      - tab "Residence" [selected]:
+        - img
+        - text: Residence
+      - tab "Wealth":
+        - img
+        - text: Wealth
+      - tab "Education":
+        - img
+        - text: Education
+    - tabpanel "Residence":
+      - heading "Residence" [level=3]
+      - heading "Child marriage prevalence" [level=4]
+      - paragraph: Review the data to find if girls living in rural areas are more likely to marry in childhood than girls in urban areas
+      - img: 76%Niger Urban Rural Total
+      - paragraph: The bubble chart shows the prevalence of child marriage (before age 18) disaggregated by residence in Niger. Data refer to the latest available year.
+      - paragraph: In Niger, 76% of girls married before age 18. The prevalence is 85% of girls in rural areas, compared with 44% in urban areas.
+      - group:
+        - text: Show data table
+        - img
+      - button "About the data":
+        - text: About the data
+        - img
+      - button "Options":
+        - text: Options
+        - img
+      - region
+    - paragraph: For more data related to child marriage, please see the child marriage country profiles available on the UNICEF Data website
+    - link "UNICEF Data":
+      - /url: https://data.unicef.org/resources/child-marriage-country-profiles/
+    - paragraph: Explore other countries
+    - heading "Where does child marriage occur?" [level=2]
+    - text: Country
+    - button "Country":
+      - img
+    - combobox "Country"
+    - img
+    - paragraph: Drag to rotate the map
+    - link "Back to Country Profiles":
+      - /url: /country-profiles/
+      - img
+      - text: Back to Country Profiles

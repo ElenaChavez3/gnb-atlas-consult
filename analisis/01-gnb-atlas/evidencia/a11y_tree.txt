@@ -1,0 +1,192 @@
+[RootWebArea] Child marriage data by country | Girls Not Brides Atlas - Girls Not Brides 
+  [region] Map 
+  [button] Toggle attribution {invalid=false}
+  [link] © Mapbox 
+    "© Mapbox"
+  " "
+  [link] © OpenStreetMap 
+    "© OpenStreetMap"
+  " "
+  [link] Improve this map 
+    "Improve this map"
+  [link] Mapbox homepage 
+  [image]  
+  [heading] Selected Data Layers {level=5}
+    "Selected Data Layers"
+  [paragraph]  
+    "Girls married by 18 years (%)"
+  "0"
+  "76"
+  [link] BACK TO OUR WEBSITE 
+    [image]  
+    "BACK TO OUR WEBSITE"
+  [image] Girls Not Brides 
+  [textbox] Select country {editable=plaintext,invalid=false,multiline=False,readonly=False,required=False}
+  [image]  
+  "Top 20 Child Marriage prevalence and burden"
+  " "
+  [checkbox]  {checked=true}
+    [image]  
+  [heading] Child marriage prevalence rates {level=5}
+    "Child marriage prevalence rates"
+  [button] Country Data {invalid=false}
+    "Country Data"
+  [button] Regional Data {invalid=false}
+    "Regional Data"
+  "Girls married by 18 years (%)"
+  " "
+  [button]  {expanded=False,invalid=false}
+    [image]  
+  [checkbox]  {checked=true}
+  "Girls married by 15 years (%)"
+  " "
+  [button]  {expanded=False,invalid=false}
+    [image]  
+  [checkbox]  {checked=true}
+  [heading] Girls Not Brides Activity {level=5}
+    "Girls Not Brides"
+    " Activity"
+  "Are there "
+  "Girls Not Brides"
+  " members?"
+  " "
+  [button]  {expanded=False,invalid=false}
+    [image]  
+  [checkbox]  {checked=true}
+  "Countries with a national strategy or plan"
+  " "
+  [button]  {expanded=False,invalid=false}
+    [image]  
+  [checkbox]  {checked=true}
+  "Is there a "
+  "Girls Not Brides"
+  " National Partnership or coalition?"
+  " "
+  [button]  {expanded=False,invalid=false}
+    [image]  
+  [checkbox]  {checked=true}
+  [heading] Legal age of marriage {level=5}
+    "Legal age of marriage"
+  "Age of marriage without consent or exceptions taken into account"
+  " "
+  [button]  {expanded=False,invalid=false}
+    [image]  
+  [checkbox]  {checked=true}
+  [paragraph]  
+    "Data supplied by "
+    [strong]  
+      "UNICEF"
+  [button] CLOSE PANEL {invalid=false}
+    [image]  
+    "CLOSE PANEL"
+  [button] Under 18 Prevalence {invalid=false}
+    "Under 18 Prevalence"
+  [button] Under 18 Burden {invalid=false}
+    "Under 18 Burden"
+  [heading] Top 20 countries with the highest prevalence rates of child marriage* {level=3}
+    "Top 20 countries with the highest prevalence rates of child marriage*"
+  [link] 01 76% Niger 
+    "01"
+    "76"
+    "% "
+    "Niger"
+  [link] 02 61% Central African Republic 
+    "02"
+    "61"
+    "% "
+    "Central African Republic"
+  [link] 03 61% Chad 
+    "03"
+    "61"
+    "% "
+    "Chad"
+  [link] 04 52% South Sudan 
+    "04"
+    "52"
+    "% "
+    "South Sudan"
+  [link] 05 51% Burkina Faso 
+    "05"
+    "51"
+    "% "
+    "Burkina Faso"
+  [link] 06 49% Mali 
+    "06"
+    "49"
+    "% "
+    "Mali"
+  [link] 07 48% Mozambique 
+    "07"
+    "48"
+    "% "
+    "Mozambique"
+  [link] 08 47% Bangladesh 
+    "08"
+    "47"
+    "% "
+    "Bangladesh"
+  [link] 09 47% Guinea 
+    "09"
+    "47"
+    "% "
+    "Guinea"
+  [link] 10 45% Somalia 
+    "10"
+    "45"
+    "% "
+    "Somalia"
+  [link] 11 41% Eritrea 
+    "11"
+    "41"
+    "% "
+    "Eritrea"
+  [link] 12 40% Ethiopia 
+    "12"
+    "40"
+    "% "
+    "Ethiopia"
+  [link] 13 39% Madagascar 
+    "13"
+    "39"
+    "% "
+    "Madagascar"
+  [link] 14 39% Malawi 
+    "14"
+    "39"
+    "% "
+    "Malawi"
+  [link] 15 37% Mauritania 
+    "15"
+    "37"
+    "% "
+    "Mauritania"
+  [link] 16 36% Suriname 
+    "16"
+    "36"
+    "% "
+    "Suriname"
+  [link] 17 35% Nepal 
+    "17"
+    "35"
+    "% "
+    "Nepal"
+  [link] 18 35% Nicaragua 
+    "18"
+    "35"
+    "% "
+    "Nicaragua"
+  [link] 19 34% Belize 
+    "19"
+    "34"
+    "% "
+    "Belize"
+  [link] 20 34% Honduras 
+    "20"
+    "34"
+    "% "
+    "Honduras"
+  "*Percentage of women 20-24 years old who were first married or in union before they were 18 years old. Source: UNICEF global databases 2025, based on Multiple Indicator Cluster Surveys (MICS), Demographic and Health Surveys (DHS), and other national surveys."
+  [link]  
+    [image]  
+  [link]  
+    [image]  

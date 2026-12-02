@@ -1,0 +1,2032 @@
+[RootWebArea] Women who were first married by age 15 or 18 (% of women ages 20-24) | World Bank Gender Data Portal {focused=True}
+  [banner]  
+    [navigation] Breadcrumb 
+      [list]  
+        [listitem]  {level=1}
+          [link] Open Data 
+            "Open Data"
+    [link] Skip to Main Content 
+      "Skip to Main Content"
+    [link] World Bank logo 
+      [image] World Bank logo  desc=World Bank logo
+    [link] Gender Data Portal 
+      "Gender Data Portal"
+    [form]  
+      [searchbox] Keyword examples {editable=plaintext,invalid=false}
+      [button]  {disabled=True,invalid=false} desc=Search
+        ""
+    [navigation]  
+      [list]  
+        [listitem]  {level=1}
+          [link] HOME 
+            "HOME"
+      [list]  
+        [listitem]  {level=1}
+          [link] ECONOMIES 
+            "ECONOMIES"
+      [list]  
+        [listitem]  {level=1}
+          [link] TOPICS 
+            "TOPICS"
+      [list]  
+        [listitem]  {level=1}
+          [link] DATA STORIES 
+            "DATA STORIES"
+      [list]  
+        [listitem]  {level=1}
+          [link] DATA AVAILABILITY 
+            "DATA AVAILABILITY"
+      [list]  
+        [listitem]  {level=1}
+          [link] RESOURCES 
+            "RESOURCES"
+      [list]  
+        [listitem]  {level=1}
+          [link] ALL INDICATORS 
+            "ALL INDICATORS"
+      [list]  
+        [listitem]  {level=1}
+          [link] ABOUT 
+            "ABOUT"
+  [main]  
+    [heading] Women who were first married by age 15 or 18 (% of women ages 20-24) {level=1}
+      "Women who were first married by age 15 or 18 (% of women ages 20-24)"
+    [paragraph]  
+      "Please see details tab for indicator definitions, original source, and methodology"
+    [heading]  {level=3}
+    [paragraph]  
+      "Access data: "
+      [link] CSV opens in a new tab 
+        "CSV"
+        "opens in a new tab"
+      " | "
+      [link] API opens in a new tab 
+        "API"
+        "opens in a new tab"
+      " | "
+      [link] Databank opens in a new tab 
+        "Databank"
+        "opens in a new tab"
+    [paragraph]  
+      "Download image as: "
+      [link] PDF 
+        "PDF"
+      " | "
+      [link] PNG 
+        "PNG"
+    "Share this page"
+    [button] Share this page {expanded=False,invalid=false}
+      ""
+      " Share"
+    [list]  
+      [listitem]  {level=1}
+        [link]  Tour this page 
+          ""
+          " "
+          "Tour this page"
+    "Jump to:"
+    [list]  
+      [listitem]  {level=1}
+        [link] Economy Comparison 
+          "Economy Comparison"
+      [listitem]  {level=1}
+        [link] Data Table 
+          "Data Table"
+      [listitem]  {level=1}
+        [link] Related Indicators 
+          "Related Indicators"
+      [listitem]  {level=1}
+        [link] Related Content 
+          "Related Content"
+    [SvgRoot]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+      [graphics-symbol]  
+    [button] Zoom in  desc=Zoom in
+    [button] Zoom out {disabled=True} desc=Zoom out
+    "Percent"
+    "0%"
+    "26%"
+    "Data not available"
+    [paragraph]  
+      [strong]  
+        "Disclaimer:"
+      " Economy borders or names do not necessarily reflect the World Bank Group's official position. This map is for illustrative purposes and does not imply the expression of any opinion on the part of the World Bank, concerning the legal status of any economy or territory or concerning the delimitation of frontiers or boundaries."
+    [tablist]  {multiselectable=False,orientation=horizontal}
+      [tab] Map {selected=True}
+        "Map"
+      [tab] Trend {selected=False}
+        "Trend"
+      [tab] Bar {selected=False}
+        "Bar"
+      [tab] Scatterplot {selected=False}
+        "Scatterplot"
+    [heading] Data Table {level=2}
+      "Data Table"
+    [link] Download selected input 
+      "DOWNLOAD SELECTED INPUT"
+      ""
+    [table]  
+      [rowgroup]  
+        [row]  
+          [columnheader] Economy {readonly=False,required=False}
+            "Economy"
+            ""
+          [columnheader] Year {readonly=False,required=False}
+            "Year"
+          [columnheader] Women who were first married by age 15 (% of women ages 20-24) {readonly=False,required=False}
+            "Women who were first married by age 15 (% of women ages 20-24)"
+      [row]  
+        [cell] Afghanistan 
+          "Afghanistan"
+        [cell] 2023 
+          "2023"
+        [cell] 9.6% 
+          "9.6%"
+      [row]  
+        [cell] Albania 
+          "Albania"
+        [cell] 2018 
+          "2018"
+        [cell] 1.4% 
+          "1.4%"
+      [row]  
+        [cell] Algeria 
+          "Algeria"
+        [cell] 2019 
+          "2019"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] American Samoa 
+          "American Samoa"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Andorra 
+          "Andorra"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Angola 
+          "Angola"
+        [cell] 2024 
+          "2024"
+        [cell] 6.2% 
+          "6.2%"
+      [row]  
+        [cell] Antigua and Barbuda 
+          "Antigua and Barbuda"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Argentina 
+          "Argentina"
+        [cell] 2020 
+          "2020"
+        [cell] 2.4% 
+          "2.4%"
+      [row]  
+        [cell] Armenia 
+          "Armenia"
+        [cell] 2016 
+          "2016"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Aruba 
+          "Aruba"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Australia 
+          "Australia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Austria 
+          "Austria"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Azerbaijan 
+          "Azerbaijan"
+        [cell] 2023 
+          "2023"
+        [cell] 0.1% 
+          "0.1%"
+      [row]  
+        [cell] Bahamas, The 
+          "Bahamas, The"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Bahrain 
+          "Bahrain"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Bangladesh 
+          "Bangladesh"
+        [cell] 2025 
+          "2025"
+        [cell] 13.4% 
+          "13.4%"
+      [row]  
+        [cell] Barbados 
+          "Barbados"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Belarus 
+          "Belarus"
+        [cell] 2019 
+          "2019"
+        [cell] 0.1% 
+          "0.1%"
+      [row]  
+        [cell] Belgium 
+          "Belgium"
+        [cell] 2020 
+          "2020"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Belize 
+          "Belize"
+        [cell] 2016 
+          "2016"
+        [cell] 6.3% 
+          "6.3%"
+      [row]  
+        [cell] Benin 
+          "Benin"
+        [cell] 2022 
+          "2022"
+        [cell] 5.9% 
+          "5.9%"
+      [row]  
+        [cell] Bermuda 
+          "Bermuda"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Bhutan 
+          "Bhutan"
+        [cell] 2023 
+          "2023"
+        [cell] 0.7% 
+          "0.7%"
+      [row]  
+        [cell] Bolivia 
+          "Bolivia"
+        [cell] 2023 
+          "2023"
+        [cell] 2.3% 
+          "2.3%"
+      [row]  
+        [cell] Bosnia and Herzegovina 
+          "Bosnia and Herzegovina"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Botswana 
+          "Botswana"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Brazil 
+          "Brazil"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] British Virgin Islands 
+          "British Virgin Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Brunei Darussalam 
+          "Brunei Darussalam"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Bulgaria 
+          "Bulgaria"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Burkina Faso 
+          "Burkina Faso"
+        [cell] 2021 
+          "2021"
+        [cell] 7.8% 
+          "7.8%"
+      [row]  
+        [cell] Burundi 
+          "Burundi"
+        [cell] 2017 
+          "2017"
+        [cell] 2.8% 
+          "2.8%"
+      [row]  
+        [cell] Cabo Verde 
+          "Cabo Verde"
+        [cell] 2018 
+          "2018"
+        [cell] 1.8% 
+          "1.8%"
+      [row]  
+        [cell] Cambodia 
+          "Cambodia"
+        [cell] 2022 
+          "2022"
+        [cell] 1.9% 
+          "1.9%"
+      [row]  
+        [cell] Cameroon 
+          "Cameroon"
+        [cell] 2018 
+          "2018"
+        [cell] 10.7% 
+          "10.7%"
+      [row]  
+        [cell] Canada 
+          "Canada"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Cayman Islands 
+          "Cayman Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Central African Republic 
+          "Central African Republic"
+        [cell] 2019 
+          "2019"
+        [cell] 25.8% 
+          "25.8%"
+      [row]  
+        [cell] Chad 
+          "Chad"
+        [cell] 2019 
+          "2019"
+        [cell] 24.2% 
+          "24.2%"
+      [row]  
+        [cell] Channel Islands 
+          "Channel Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Chile 
+          "Chile"
+        [cell] 2024 
+          "2024"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] China 
+          "China"
+        [cell] 2020 
+          "2020"
+        [cell] 0.1% 
+          "0.1%"
+      [row]  
+        [cell] Colombia 
+          "Colombia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Comoros 
+          "Comoros"
+        [cell] 2022 
+          "2022"
+        [cell] 4.9% 
+          "4.9%"
+      [row]  
+        [cell] Congo, Dem. Rep. 
+          "Congo, Dem. Rep."
+        [cell] 2024 
+          "2024"
+        [cell] 7.8% 
+          "7.8%"
+      [row]  
+        [cell] Congo, Rep. 
+          "Congo, Rep."
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Costa Rica 
+          "Costa Rica"
+        [cell] 2018 
+          "2018"
+        [cell] 2% 
+          "2%"
+      [row]  
+        [cell] Cote d'Ivoire 
+          "Cote d'Ivoire"
+        [cell] 2021 
+          "2021"
+        [cell] 7.4% 
+          "7.4%"
+      [row]  
+        [cell] Croatia 
+          "Croatia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Cuba 
+          "Cuba"
+        [cell] 2019 
+          "2019"
+        [cell] 4.8% 
+          "4.8%"
+      [row]  
+        [cell] Curacao 
+          "Curacao"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Cyprus 
+          "Cyprus"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Czechia 
+          "Czechia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Denmark 
+          "Denmark"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Djibouti 
+          "Djibouti"
+        [cell] 2019 
+          "2019"
+        [cell] 1.4% 
+          "1.4%"
+      [row]  
+        [cell] Dominica 
+          "Dominica"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Dominican Republic 
+          "Dominican Republic"
+        [cell] 2019 
+          "2019"
+        [cell] 9.4% 
+          "9.4%"
+      [row]  
+        [cell] Ecuador 
+          "Ecuador"
+        [cell] 2018 
+          "2018"
+        [cell] 3.8% 
+          "3.8%"
+      [row]  
+        [cell] Egypt, Arab Rep. 
+          "Egypt, Arab Rep."
+        [cell] 2021 
+          "2021"
+        [cell] 1.8% 
+          "1.8%"
+      [row]  
+        [cell] El Salvador 
+          "El Salvador"
+        [cell] 2021 
+          "2021"
+        [cell] 4.3% 
+          "4.3%"
+      [row]  
+        [cell] Equatorial Guinea 
+          "Equatorial Guinea"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Eritrea 
+          "Eritrea"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Estonia 
+          "Estonia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Eswatini 
+          "Eswatini"
+        [cell] 2022 
+          "2022"
+        [cell] 0.1% 
+          "0.1%"
+      [row]  
+        [cell] Ethiopia 
+          "Ethiopia"
+        [cell] 2016 
+          "2016"
+        [cell] 14.1% 
+          "14.1%"
+      [row]  
+        [cell] Faroe Islands 
+          "Faroe Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Fiji 
+          "Fiji"
+        [cell] 2021 
+          "2021"
+        [cell] 0.2% 
+          "0.2%"
+      [row]  
+        [cell] Finland 
+          "Finland"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] France 
+          "France"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] French Polynesia 
+          "French Polynesia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Gabon 
+          "Gabon"
+        [cell] 2021 
+          "2021"
+        [cell] 2.9% 
+          "2.9%"
+      [row]  
+        [cell] Gambia, The 
+          "Gambia, The"
+        [cell] 2020 
+          "2020"
+        [cell] 5.6% 
+          "5.6%"
+      [row]  
+        [cell] Georgia 
+          "Georgia"
+        [cell] 2022 
+          "2022"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Germany 
+          "Germany"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Ghana 
+          "Ghana"
+        [cell] 2022 
+          "2022"
+        [cell] 3.3% 
+          "3.3%"
+      [row]  
+        [cell] Gibraltar 
+          "Gibraltar"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Greece 
+          "Greece"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Greenland 
+          "Greenland"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Grenada 
+          "Grenada"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Guam 
+          "Guam"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Guatemala 
+          "Guatemala"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Guinea 
+          "Guinea"
+        [cell] 2018 
+          "2018"
+        [cell] 17% 
+          "17%"
+      [row]  
+        [cell] Guinea-Bissau 
+          "Guinea-Bissau"
+        [cell] 2019 
+          "2019"
+        [cell] 8.1% 
+          "8.1%"
+      [row]  
+        [cell] Guyana 
+          "Guyana"
+        [cell] 2020 
+          "2020"
+        [cell] 6.3% 
+          "6.3%"
+      [row]  
+        [cell] Haiti 
+          "Haiti"
+        [cell] 2017 
+          "2017"
+        [cell] 2.1% 
+          "2.1%"
+      [row]  
+        [cell] Honduras 
+          "Honduras"
+        [cell] 2019 
+          "2019"
+        [cell] 9.2% 
+          "9.2%"
+      [row]  
+        [cell] Hong Kong SAR, China 
+          "Hong Kong SAR, China"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Hungary 
+          "Hungary"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Iceland 
+          "Iceland"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] India 
+          "India"
+        [cell] 2021 
+          "2021"
+        [cell] 4% 
+          "4%"
+      [row]  
+        [cell] Indonesia 
+          "Indonesia"
+        [cell] 2017 
+          "2017"
+        [cell] 2% 
+          "2%"
+      [row]  
+        [cell] Iran, Islamic Rep. 
+          "Iran, Islamic Rep."
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Iraq 
+          "Iraq"
+        [cell] 2018 
+          "2018"
+        [cell] 7.2% 
+          "7.2%"
+      [row]  
+        [cell] Ireland 
+          "Ireland"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Isle of Man 
+          "Isle of Man"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Israel 
+          "Israel"
+        [cell] 2022 
+          "2022"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Italy 
+          "Italy"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Jamaica 
+          "Jamaica"
+        [cell] 2022 
+          "2022"
+        [cell] 5.6% 
+          "5.6%"
+      [row]  
+        [cell] Japan 
+          "Japan"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Jordan 
+          "Jordan"
+        [cell] 2023 
+          "2023"
+        [cell] 1% 
+          "1%"
+      [row]  
+        [cell] Kazakhstan 
+          "Kazakhstan"
+        [cell] 2024 
+          "2024"
+        [cell] 0.2% 
+          "0.2%"
+      [row]  
+        [cell] Kenya 
+          "Kenya"
+        [cell] 2022 
+          "2022"
+        [cell] 2.2% 
+          "2.2%"
+      [row]  
+        [cell] Kiribati 
+          "Kiribati"
+        [cell] 2019 
+          "2019"
+        [cell] 2.4% 
+          "2.4%"
+      [row]  
+        [cell] Korea, Dem. People's Rep. 
+          "Korea, Dem. People's Rep."
+        [cell] 2017 
+          "2017"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Korea, Rep. 
+          "Korea, Rep."
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Kosovo 
+          "Kosovo"
+        [cell] 2020 
+          "2020"
+        [cell] 0.8% 
+          "0.8%"
+      [row]  
+        [cell] Kuwait 
+          "Kuwait"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Kyrgyz Republic 
+          "Kyrgyz Republic"
+        [cell] 2023 
+          "2023"
+        [cell] 0.3% 
+          "0.3%"
+      [row]  
+        [cell] Lao PDR 
+          "Lao PDR"
+        [cell] 2023 
+          "2023"
+        [cell] 6.1% 
+          "6.1%"
+      [row]  
+        [cell] Latvia 
+          "Latvia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Lebanon 
+          "Lebanon"
+        [cell] 2016 
+          "2016"
+        [cell] 1.4% 
+          "1.4%"
+      [row]  
+        [cell] Lesotho 
+          "Lesotho"
+        [cell] 2024 
+          "2024"
+        [cell] 1.3% 
+          "1.3%"
+      [row]  
+        [cell] Liberia 
+          "Liberia"
+        [cell] 2020 
+          "2020"
+        [cell] 5.8% 
+          "5.8%"
+      [row]  
+        [cell] Libya 
+          "Libya"
+        [cell] 2025 
+          "2025"
+        [cell] 0.3% 
+          "0.3%"
+      [row]  
+        [cell] Liechtenstein 
+          "Liechtenstein"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Lithuania 
+          "Lithuania"
+        [cell] 2022 
+          "2022"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Luxembourg 
+          "Luxembourg"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Macao SAR, China 
+          "Macao SAR, China"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Madagascar 
+          "Madagascar"
+        [cell] 2021 
+          "2021"
+        [cell] 12.7% 
+          "12.7%"
+      [row]  
+        [cell] Malawi 
+          "Malawi"
+        [cell] 2024 
+          "2024"
+        [cell] 6.4% 
+          "6.4%"
+      [row]  
+        [cell] Malaysia 
+          "Malaysia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Maldives 
+          "Maldives"
+        [cell] 2017 
+          "2017"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Mali 
+          "Mali"
+        [cell] 2024 
+          "2024"
+        [cell] 14.4% 
+          "14.4%"
+      [row]  
+        [cell] Malta 
+          "Malta"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Marshall Islands 
+          "Marshall Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Mauritania 
+          "Mauritania"
+        [cell] 2021 
+          "2021"
+        [cell] 15.5% 
+          "15.5%"
+      [row]  
+        [cell] Mauritius 
+          "Mauritius"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Mexico 
+          "Mexico"
+        [cell] 2023 
+          "2023"
+        [cell] 3.7% 
+          "3.7%"
+      [row]  
+        [cell] Micronesia, Fed. Sts. 
+          "Micronesia, Fed. Sts."
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Moldova 
+          "Moldova"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Monaco 
+          "Monaco"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Mongolia 
+          "Mongolia"
+        [cell] 2023 
+          "2023"
+        [cell] 0.6% 
+          "0.6%"
+      [row]  
+        [cell] Montenegro 
+          "Montenegro"
+        [cell] 2018 
+          "2018"
+        [cell] 1.9% 
+          "1.9%"
+      [row]  
+        [cell] Morocco 
+          "Morocco"
+        [cell] 2018 
+          "2018"
+        [cell] 0.5% 
+          "0.5%"
+      [row]  
+        [cell] Mozambique 
+          "Mozambique"
+        [cell] 2023 
+          "2023"
+        [cell] 12.9% 
+          "12.9%"
+      [row]  
+        [cell] Myanmar 
+          "Myanmar"
+        [cell] 2016 
+          "2016"
+        [cell] 1.9% 
+          "1.9%"
+      [row]  
+        [cell] Namibia 
+          "Namibia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Nauru 
+          "Nauru"
+        [cell] 2023 
+          "2023"
+        [cell] 0.8% 
+          "0.8%"
+      [row]  
+        [cell] Nepal 
+          "Nepal"
+        [cell] 2022 
+          "2022"
+        [cell] 5.8% 
+          "5.8%"
+      [row]  
+        [cell] Netherlands 
+          "Netherlands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] New Caledonia 
+          "New Caledonia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] New Zealand 
+          "New Zealand"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Nicaragua 
+          "Nicaragua"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Niger 
+          "Niger"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Nigeria 
+          "Nigeria"
+        [cell] 2024 
+          "2024"
+        [cell] 11.4% 
+          "11.4%"
+      [row]  
+        [cell] North Macedonia 
+          "North Macedonia"
+        [cell] 2019 
+          "2019"
+        [cell] 0.3% 
+          "0.3%"
+      [row]  
+        [cell] Northern Mariana Islands 
+          "Northern Mariana Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Norway 
+          "Norway"
+        [cell] 2022 
+          "2022"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Oman 
+          "Oman"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Pakistan 
+          "Pakistan"
+        [cell] 2018 
+          "2018"
+        [cell] 3.6% 
+          "3.6%"
+      [row]  
+        [cell] Palau 
+          "Palau"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Panama 
+          "Panama"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Papua New Guinea 
+          "Papua New Guinea"
+        [cell] 2018 
+          "2018"
+        [cell] 8% 
+          "8%"
+      [row]  
+        [cell] Paraguay 
+          "Paraguay"
+        [cell] 2016 
+          "2016"
+        [cell] 3.6% 
+          "3.6%"
+      [row]  
+        [cell] Peru 
+          "Peru"
+        [cell] 2024 
+          "2024"
+        [cell] 1.8% 
+          "1.8%"
+      [row]  
+        [cell] Philippines 
+          "Philippines"
+        [cell] 2022 
+          "2022"
+        [cell] 1.5% 
+          "1.5%"
+      [row]  
+        [cell] Poland 
+          "Poland"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Portugal 
+          "Portugal"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Puerto Rico 
+          "Puerto Rico"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Qatar 
+          "Qatar"
+        [cell] 2023 
+          "2023"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Romania 
+          "Romania"
+        [cell] 2021 
+          "2021"
+        [cell] 0.5% 
+          "0.5%"
+      [row]  
+        [cell] Russian Federation 
+          "Russian Federation"
+        [cell] 2017 
+          "2017"
+        [cell] 0.3% 
+          "0.3%"
+      [row]  
+        [cell] Rwanda 
+          "Rwanda"
+        [cell] 2020 
+          "2020"
+        [cell] 0.3% 
+          "0.3%"
+      [row]  
+        [cell] Samoa 
+          "Samoa"
+        [cell] 2020 
+          "2020"
+        [cell] 0.9% 
+          "0.9%"
+      [row]  
+        [cell] San Marino 
+          "San Marino"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Sao Tome and Principe 
+          "Sao Tome and Principe"
+        [cell] 2019 
+          "2019"
+        [cell] 5.4% 
+          "5.4%"
+      [row]  
+        [cell] Saudi Arabia 
+          "Saudi Arabia"
+        [cell] 2024 
+          "2024"
+        [cell] 0.4% 
+          "0.4%"
+      [row]  
+        [cell] Senegal 
+          "Senegal"
+        [cell] 2023 
+          "2023"
+        [cell] 9% 
+          "9%"
+      [row]  
+        [cell] Serbia 
+          "Serbia"
+        [cell] 2019 
+          "2019"
+        [cell] 1.2% 
+          "1.2%"
+      [row]  
+        [cell] Seychelles 
+          "Seychelles"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Sierra Leone 
+          "Sierra Leone"
+        [cell] 2019 
+          "2019"
+        [cell] 8.6% 
+          "8.6%"
+      [row]  
+        [cell] Singapore 
+          "Singapore"
+        [cell] 2025 
+          "2025"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Sint Maarten (Dutch part) 
+          "Sint Maarten (Dutch part)"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Slovak Republic 
+          "Slovak Republic"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Slovenia 
+          "Slovenia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Solomon Islands 
+          "Solomon Islands"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Somalia 
+          "Somalia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] South Africa 
+          "South Africa"
+        [cell] 2016 
+          "2016"
+        [cell] 0.9% 
+          "0.9%"
+      [row]  
+        [cell] South Sudan 
+          "South Sudan"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Spain 
+          "Spain"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Sri Lanka 
+          "Sri Lanka"
+        [cell] 2016 
+          "2016"
+        [cell] 0.9% 
+          "0.9%"
+      [row]  
+        [cell] St. Kitts and Nevis 
+          "St. Kitts and Nevis"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] St. Lucia 
+          "St. Lucia"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] St. Martin (French part) 
+          "St. Martin (French part)"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] St. Vincent and the Grenadines 
+          "St. Vincent and the Grenadines"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Sudan 
+          "Sudan"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Suriname 
+          "Suriname"
+        [cell] 2018 
+          "2018"
+        [cell] 8.8% 
+          "8.8%"
+      [row]  
+        [cell] Sweden 
+          "Sweden"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Switzerland 
+          "Switzerland"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Syrian Arab Republic 
+          "Syrian Arab Republic"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Tajikistan 
+          "Tajikistan"
+        [cell] 2023 
+          "2023"
+        [cell] 0.4% 
+          "0.4%"
+      [row]  
+        [cell] Tanzania 
+          "Tanzania"
+        [cell] 2022 
+          "2022"
+        [cell] 5.2% 
+          "5.2%"
+      [row]  
+        [cell] Thailand 
+          "Thailand"
+        [cell] 2022 
+          "2022"
+        [cell] 5.5% 
+          "5.5%"
+      [row]  
+        [cell] Timor-Leste 
+          "Timor-Leste"
+        [cell] 2016 
+          "2016"
+        [cell] 2.6% 
+          "2.6%"
+      [row]  
+        [cell] Togo 
+          "Togo"
+        [cell] 2017 
+          "2017"
+        [cell] 6.4% 
+          "6.4%"
+      [row]  
+        [cell] Tonga 
+          "Tonga"
+        [cell] 2019 
+          "2019"
+        [cell] 0.4% 
+          "0.4%"
+      [row]  
+        [cell] Trinidad and Tobago 
+          "Trinidad and Tobago"
+        [cell] 2022 
+          "2022"
+        [cell] 0.7% 
+          "0.7%"
+      [row]  
+        [cell] Tunisia 
+          "Tunisia"
+        [cell] 2023 
+          "2023"
+        [cell] 0.1% 
+          "0.1%"
+      [row]  
+        [cell] Turkiye 
+          "Turkiye"
+        [cell] 2018 
+          "2018"
+        [cell] 2% 
+          "2%"
+      [row]  
+        [cell] Turkmenistan 
+          "Turkmenistan"
+        [cell] 2024 
+          "2024"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Turks and Caicos Islands 
+          "Turks and Caicos Islands"
+        [cell] 2020 
+          "2020"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Tuvalu 
+          "Tuvalu"
+        [cell] 2020 
+          "2020"
+        [cell] 0% 
+          "0%"
+      [row]  
+        [cell] Uganda 
+          "Uganda"
+        [cell] 2016 
+          "2016"
+        [cell] 7.3% 
+          "7.3%"
+      [row]  
+        [cell] Ukraine 
+          "Ukraine"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] United Arab Emirates 
+          "United Arab Emirates"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] United Kingdom 
+          "United Kingdom"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] United States 
+          "United States"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Uruguay 
+          "Uruguay"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Uzbekistan 
+          "Uzbekistan"
+        [cell] 2022 
+          "2022"
+        [cell] 0.2% 
+          "0.2%"
+      [row]  
+        [cell] Vanuatu 
+          "Vanuatu"
+        [cell] 2023 
+          "2023"
+        [cell] 4.5% 
+          "4.5%"
+      [row]  
+        [cell] Venezuela, RB 
+          "Venezuela, RB"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] Vietnam 
+          "Vietnam"
+        [cell] 2021 
+          "2021"
+        [cell] 1.1% 
+          "1.1%"
+      [row]  
+        [cell] Virgin Islands (U.S.) 
+          "Virgin Islands (U.S.)"
+        [cell] 2025 
+          "2025"
+        [cell] N/A 
+          "N/A"
+      [row]  
+        [cell] West Bank and Gaza 
+          "West Bank and Gaza"
+        [cell] 2020 
+          "2020"
+        [cell] 0.7% 
+          "0.7%"
+      [row]  
+        [cell] Yemen, Rep. 
+          "Yemen, Rep."
+        [cell] 2023 
+          "2023"
+        [cell] 6.5% 
+          "6.5%"
+      [row]  
+        [cell] Zambia 
+          "Zambia"
+        [cell] 2024 
+          "2024"
+        [cell] 3.5% 
+          "3.5%"
+      [row]  
+        [cell] Zimbabwe 
+          "Zimbabwe"
+        [cell] 2019 
+          "2019"
+        [cell] 5.4% 
+          "5.4%"
+    [heading] Related Indicators {level=2}
+      "Related Indicators"
+    [list]  
+      [listitem]  {level=1}
+        [link] Mean age at first marriage 
+          "Mean age at first marriage"
+      [listitem]  {level=1}
+        [link] Adolescent fertility rate (births per 1,000 women ages 15-19) 
+          "Adolescent fertility rate (births per 1,000 women ages 15-19)"
+      [listitem]  {level=1}
+        [link] Unmet need for contraception (% of married women ages 15-49) 
+          "Unmet need for contraception (% of married women ages 15-49)"
+      [listitem]  {level=1}
+        [link] Contraceptive prevalence (% of women ages 15-49) 
+          "Contraceptive prevalence (% of women ages 15-49)"
+      [listitem]  {level=1}
+        [link] Maternal mortality ratio (modeled estimate, per 100,000 live births) 
+          "Maternal mortality ratio (modeled estimate, per 100,000 live births)"
+    [heading] Related Content {level=2}
+      "Related Content"
+    [link] SEE ALL DATA STORIES  
+      "SEE ALL DATA STORIES"
+      " "
+      ""
+    [image] Love, marriage, and development: 4 observations  desc=Love, marriage, and development: 4 observations
+    [heading] Love, marriage, and development: 4 observations opens in a new tab {level=2}
+      [link] Love, marriage, and development: 4 observations opens in a new tab 
+        "Love, marriage, and development: 4 observations"
+        "opens in a new tab"
+    "Learn about the marriage age gap between men and women across regions and countries and how the age at which you marry might be correlated with income level or having more children."
+    [image] Investing in girls’ education in the time of COVID-19  desc=Investing in girls’ education in the time of COVID-19
+    [heading] Investing in girls’ education in the time of COVID-19 opens in a new tab {level=2}
+      [link] Investing in girls’ education in the time of COVID-19 opens in a new tab 
+        "Investing in girls’ education in the time of COVID-19"
+        "opens in a new tab"
+    "Read how COVID-19, social norms, and harmful practices like child marriage are impacting girls’ education in Bangladesh."
+    [image] Is there data to measure the future of our girls?  desc=Is there data to measure the future of our girls?
+    [heading] Is there data to measure the future of our girls? opens in a new tab {level=2}
+      [link] Is there data to measure the future of our girls? opens in a new tab 
+        "Is there data to measure the future of our girls?"
+        "opens in a new tab"
+    "Learn about the data gaps in measuring the progress of girls’ enrollment in schools, child marriage, and child labor."
+    [image] The Social and Educational Consequences of Adolescent Childbearing  desc=The Social and Educational Consequences of Adolescent Childbearing
+    [heading] The Social and Educational Consequences of Adolescent Childbearing opens in a new tab {level=2}
+      [link] The Social and Educational Consequences of Adolescent Childbearing opens in a new tab 
+        "The Social and Educational Consequences of Adolescent Childbearing"
+        "opens in a new tab"
+    "Adolescent fertility is widely recognized as having significant consequences for young women. Early child-bearing is associated with lower schooling levels, child marriage, and worse labor market outcomes for young women. Despite these implications and notwithstanding downward trends in many countries, in many parts of the world, rates of adolescent fertility remain persistently high."
+    [link] Back To Top  
+      "Back To Top"
+      " "
+      ""
+  [contentinfo]  
+    [list]  
+      [listitem]  {level=1}
+        [link] World Bank Group logo 
+          [image] World Bank Group logo  desc=World Bank Group logo
+    [list]  
+      [listitem]  {level=1}
+        [link] IBRD 
+          "IBRD"
+      [listitem]  {level=1}
+        [link] IDA 
+          "IDA"
+      [listitem]  {level=1}
+        [link] IFC 
+          "IFC"
+      [listitem]  {level=1}
+        [link] MIGA 
+          "MIGA"
+      [listitem]  {level=1}
+        [link] ICSID 
+          "ICSID"
+    [list]  
+      [listitem]  {level=1}
+        [link] World Bank Facebook page icon  desc=World Bank Facebook page
+          ""
+      [listitem]  {level=1}
+        [link] World Bank x.com page icon  desc=World Bank x.com page
+          ""
+      [listitem]  {level=1}
+        [link] World Bank linkedln page icon  desc=World Bank linkedln page
+          ""
+      [listitem]  {level=1}
+        [link] World Bank instagram page icon  desc=World Bank instagram page
+          ""
+      [listitem]  {level=1}
+        [link] World Bank youtube page icon  desc=World Bank youtube page
+          ""
+      [listitem]  {level=1}
+        [link] World Bank flickr page icon  desc=World Bank flickr page
+          ""
+    [list]  
+      [listitem]  {level=1}
+        [link] Who We Are 
+          "Who We Are"
+      [listitem]  {level=1}
+        [link] News 
+          "News"
+      [listitem]  {level=1}
+        [link] Careers 
+          "Careers"
+      [listitem]  {level=1}
+        [link] Contact 
+          "Contact"
+    [list]  
+      [listitem]  {level=1}
+        [link] Countries 
+          "Countries"
+      [listitem]  {level=1}
+        [link] Topics 
+          "Topics"
+      [listitem]  {level=1}
+        [link] Projects & Operations 
+          "Projects & Operations"
+      [listitem]  {level=1}
+        [link] Research & Publications 
+          "Research & Publications"
+    [list]  
+      [listitem]  {level=1}
+        [link] Events 
+          "Events"
+      [listitem]  {level=1}
+        [link] Data 
+          "Data"
+      [listitem]  {level=1}
+        [link] Knowledge Academy 
+          "Knowledge Academy"
+      [listitem]  {level=1}
+        [link] Results Scorecard 
+          "Results Scorecard"
+    [list]  
+      [listitem]  {level=1}
+        [paragraph]  
+          "STAY CURRENT"
+          " WITH OUR LATEST DATA & INSIGHTS"
+      [listitem]  {level=1}
+        [link] SUBSCRIBE HERE 
+          "SUBSCRIBE HERE"
+    [list]  
+      [listitem]  {level=1}
+        [paragraph]  
+          "© 2026 The World Bank Group, All Rights Reserved."
+    [list]  
+      [listitem]  {level=1}
+        [link] Legal 
+          "Legal"
+      [listitem]  {level=1}
+        [link] Privacy Notice 
+          "Privacy Notice"
+      [listitem]  {level=1}
+        [link] Site Accessibility 
+          "Site Accessibility"
+      [listitem]  {level=1}
+        [link] Access to Information 
+          "Access to Information"
+      [listitem]  {level=1}
+        [link] Scam Alert 
+          "Scam Alert"
+      [listitem]  {level=1}
+        [link] File a Complaint 
+          "File a Complaint"
+  [button] FEEDBACK SURVEY {invalid=false}
+    "FEEDBACK SURVEY"
+  [dialog]  {modal=False}
+    [heading]  {level=1}
+    [button] × 
+      "×"
+    [paragraph]  
+      "Indicator pages allow you to explore the Portal’s data in more detail in four main views - Map, Trend, Bar, and Scatterplot. In each view, hover over the visualization to see the values."
+    [tablist]  {multiselectable=False,orientation=horizontal}
+      [button]   
+        " "
+      [button]   
+        " "
+      [button]   
+        " "
+      [button]   
+        " "
+      [button]   
+        " "
+      [button]   
+        " "
+    [button] Next {focused=True}
+      "Next"

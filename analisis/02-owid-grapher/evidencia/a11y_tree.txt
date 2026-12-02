@@ -1,0 +1,1655 @@
+[RootWebArea] Share of women who were married by age 18, 2025 {focused=True}
+  [banner]  
+    [link] Our World in Data 
+      "Our World"
+      [LineBreak] 
+ 
+        [InlineTextBox] 
+ 
+      "in Data"
+    [navigation]  
+      [list]  
+        [listitem]  {level=1}
+          [button] Toggle topics menu {invalid=false}
+            "Browse by topic"
+        [listitem]  {level=1}
+          [link] Data 
+            "Data"
+        [listitem]  {level=1}
+          [link] Latest 
+            "Latest"
+        [listitem]  {level=1}
+          [button] Toggle resources menu {invalid=false}
+            "Resources"
+        [listitem]  {level=1}
+          [button] Toggle about menu {invalid=false}
+            "About"
+    [combobox] Submit {expanded=False,hasPopup=listbox,required=False}
+      [search]  
+        [LabelText] Submit 
+          [button] Submit {disabled=True,invalid=false}
+            [image]  
+        [searchbox] Submit {autocomplete=both,editable=plaintext,invalid=false}
+    [button] Toggle subscribe menu {invalid=false}
+      "Subscribe"
+    [link] Donate 
+      "Donate"
+  [main]  
+    [figure]  
+      [image]  
+      [heading] Share of women who were married by age 18, 2025 {level=1}
+        "Share of women who were married by age 18"
+        "2025"
+      [paragraph]  
+        "Women aged 20-24, who were married or in a union before they reached the age of 18."
+      [navigation]  
+        [tablist]  {multiselectable=False,orientation=horizontal}
+          [tab] Table {selected=False}
+            "Table"
+          [tab] Map {selected=True}
+            "Map"
+          [tab] Line {selected=False}
+            "Line"
+        [button] Show more chart types {expanded=False,hasPopup=menu,invalid=false}
+          "+ "
+          "4"
+      [SvgRoot]  
+        [group]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+          [graphics-symbol]  
+        "No data"
+        "0%"
+        "10%"
+        "20%"
+        "30%"
+        "40%"
+        "50%"
+        "60%"
+        "70%"
+      [group] Timeline controls 
+        [button] Play time-lapse {invalid=false}
+        [button] Jump to 1985 {invalid=false}
+          "1985"
+        [group] Time range slider 
+          [slider] Start time: 2025 {orientation=horizontal,valuemax=2025,valuemin=1985} desc=Use arrow keys to adjust by one step, Page Up/Down for larger steps, Home/End to jump to minimum/maximum.
+          [slider] End time: 2025 {orientation=horizontal,valuemax=2025,valuemin=1985} desc=Use arrow keys to adjust by one step, Page Up/Down for larger steps, Home/End to jump to minimum/maximum.
+        [button] Jump to 2025 {invalid=false}
+          "2025"
+      [sectionfooter]  
+        [paragraph]  
+          [strong]  
+            "Data source:"
+          " UNICEF and The DHS Program (ICF), via World Bank (2026)"
+          " – "
+          [link] Learn more about this data 
+            "Learn more about this data"
+        [paragraph]  
+          [strong]  
+            "Note:"
+          " Where data for 2025 is unavailable, the value from the closest year between 2015 and 2024 is shown instead."
+        [link] OurWorldinData.org/women-rights 
+          "OurWorldinData.org/women-rights"
+        " "
+        "|"
+        " "
+        [link] CC BY 
+          "CC BY"
+        [list]  
+          [listitem]  {level=1}
+            [button] Download {invalid=false}
+          [listitem]  {level=1}
+            [button] Share {invalid=false}
+          [listitem]  {level=1}
+            [button] Enter full-screen {invalid=false}
+      [heading] SELECT COUNTRIES AND REGIONS {level=2}
+        "SELECT COUNTRIES AND REGIONS"
+      [searchbox] Search for a country or region {editable=plaintext,invalid=false}
+      "Search for a country or region"
+      [button] Sort by: Women who were first married by age 18 (% of women ages 20-24), 2025 Sort by {expanded=False,hasPopup=listbox,invalid=false}
+        "Sort by: "
+        "Women who were first married by age 18 (% of women ages 20-24)"
+        ", "
+        "2025"
+      [button]  {invalid=false}
+      [list]  
+      [button] Filter by type: All (208) Filter by type {expanded=False,hasPopup=listbox,invalid=false}
+        "Filter by type: "
+        "All"
+        " "
+        "("
+        "208"
+        ")"
+      [list]  
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Central African Republic {checked=false,invalid=false}
+            "Central African Republic"
+          "61%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Chad {checked=false,invalid=false}
+            "Chad"
+          "60.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Mali {checked=false,invalid=false}
+            "Mali"
+          "48.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Mozambique {checked=false,invalid=false}
+            "Mozambique"
+          "48.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bangladesh {checked=false,invalid=false}
+            "Bangladesh"
+          "47.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Guinea {checked=false,invalid=false}
+            "Guinea"
+          "46.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Ethiopia {checked=false,invalid=false}
+            "Ethiopia"
+          "40.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Madagascar {checked=false,invalid=false}
+            "Madagascar"
+          "38.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Malawi {checked=false,invalid=false}
+            "Malawi"
+          "38.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Burkina Faso {checked=false,invalid=false}
+            "Burkina Faso"
+          "38.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Mauritania {checked=false,invalid=false}
+            "Mauritania"
+          "36.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Suriname {checked=false,invalid=false}
+            "Suriname"
+          "36%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Nepal {checked=false,invalid=false}
+            "Nepal"
+          "34.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Honduras {checked=false,invalid=false}
+            "Honduras"
+          "34%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Uganda {checked=false,invalid=false}
+            "Uganda"
+          "34%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Zimbabwe {checked=false,invalid=false}
+            "Zimbabwe"
+          "33.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Belize {checked=false,invalid=false}
+            "Belize"
+          "33.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Nigeria {checked=false,invalid=false}
+            "Nigeria"
+          "33.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Guyana {checked=false,invalid=false}
+            "Guyana"
+          "32.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Dominican Republic {checked=false,invalid=false}
+            "Dominican Republic"
+          "31.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Sub-Saharan Africa (WB) {checked=false,invalid=false}
+            "Sub-Saharan Africa"
+            " ("
+            "WB"
+            ")"
+          "31.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Laos {checked=false,invalid=false}
+            "Laos"
+          "30.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Senegal {checked=false,invalid=false}
+            "Senegal"
+          "30.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Democratic Republic of Congo {checked=false,invalid=false}
+            "Democratic Republic of Congo"
+          "29.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Cameroon {checked=false,invalid=false}
+            "Cameroon"
+          "29.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Sierra Leone {checked=false,invalid=false}
+            "Sierra Leone"
+          "29.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Yemen {checked=false,invalid=false}
+            "Yemen"
+          "29.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Guatemala {checked=false,invalid=false}
+            "Guatemala"
+          "29.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Cuba {checked=false,invalid=false}
+            "Cuba"
+          "29.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Tanzania {checked=false,invalid=false}
+            "Tanzania"
+          "29.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Afghanistan {checked=false,invalid=false}
+            "Afghanistan"
+          "28.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Sao Tome and Principe {checked=false,invalid=false}
+            "Sao Tome and Principe"
+          "28%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Iraq {checked=false,invalid=false}
+            "Iraq"
+          "27.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Benin {checked=false,invalid=false}
+            "Benin"
+          "27.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Congo {checked=false,invalid=false}
+            "Congo"
+          "27.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Papua New Guinea {checked=false,invalid=false}
+            "Papua New Guinea"
+          "27.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Jamaica {checked=false,invalid=false}
+            "Jamaica"
+          "26.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Cote d'Ivoire {checked=false,invalid=false}
+            "Cote d'Ivoire"
+          "25.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Guinea-Bissau {checked=false,invalid=false}
+            "Guinea-Bissau"
+          "25.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] South Asia (WB) {checked=false,invalid=false}
+            "South Asia"
+            " ("
+            "WB"
+            ")"
+          "25.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Liberia {checked=false,invalid=false}
+            "Liberia"
+          "24.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Togo {checked=false,invalid=false}
+            "Togo"
+          "24.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Lower-middle-income countries {checked=false,invalid=false}
+            "Lower-middle-income countries"
+          "24.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Zambia {checked=false,invalid=false}
+            "Zambia"
+          "23.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Colombia {checked=false,invalid=false}
+            "Colombia"
+          "23.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Angola {checked=false,invalid=false}
+            "Angola"
+          "23.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Gambia {checked=false,invalid=false}
+            "Gambia"
+          "23.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] India {checked=false,invalid=false}
+            "India"
+          "22.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Ecuador {checked=false,invalid=false}
+            "Ecuador"
+          "22.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Paraguay {checked=false,invalid=false}
+            "Paraguay"
+          "21.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Solomon Islands {checked=false,invalid=false}
+            "Solomon Islands"
+          "21.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Vanuatu {checked=false,invalid=false}
+            "Vanuatu"
+          "20.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Comoros {checked=false,invalid=false}
+            "Comoros"
+          "20.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] El Salvador {checked=false,invalid=false}
+            "El Salvador"
+          "19.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Burundi {checked=false,invalid=false}
+            "Burundi"
+          "19%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Kiribati {checked=false,invalid=false}
+            "Kiribati"
+          "18.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Pakistan {checked=false,invalid=false}
+            "Pakistan"
+          "18.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Mexico {checked=false,invalid=false}
+            "Mexico"
+          "18.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Nauru {checked=false,invalid=false}
+            "Nauru"
+          "18.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Cambodia {checked=false,invalid=false}
+            "Cambodia"
+          "17.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Peru {checked=false,invalid=false}
+            "Peru"
+          "17.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Middle East, North Africa, Afghanistan and Pakistan (WB) {checked=false,invalid=false}
+            "Middle East, North Africa, Afghanistan and Pakistan"
+            " ("
+            "WB"
+            ")"
+          "17.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Costa Rica {checked=false,invalid=false}
+            "Costa Rica"
+          "17.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Thailand {checked=false,invalid=false}
+            "Thailand"
+          "17%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Indonesia {checked=false,invalid=false}
+            "Indonesia"
+          "16.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Ghana {checked=false,invalid=false}
+            "Ghana"
+          "16.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Myanmar {checked=false,invalid=false}
+            "Myanmar"
+          "16%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Egypt {checked=false,invalid=false}
+            "Egypt"
+          "15.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Argentina {checked=false,invalid=false}
+            "Argentina"
+          "15.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Azerbaijan {checked=false,invalid=false}
+            "Azerbaijan"
+          "15%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] East Timor {checked=false,invalid=false}
+            "East Timor"
+          "14.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Haiti {checked=false,invalid=false}
+            "Haiti"
+          "14.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Turkey {checked=false,invalid=false}
+            "Turkey"
+          "14.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Vietnam {checked=false,invalid=false}
+            "Vietnam"
+          "14.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bolivia {checked=false,invalid=false}
+            "Bolivia"
+          "14.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Morocco {checked=false,invalid=false}
+            "Morocco"
+          "13.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Lesotho {checked=false,invalid=false}
+            "Lesotho"
+          "13.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Palestine {checked=false,invalid=false}
+            "Palestine"
+          "13.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Gabon {checked=false,invalid=false}
+            "Gabon"
+          "13.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Kenya {checked=false,invalid=false}
+            "Kenya"
+          "12.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Albania {checked=false,invalid=false}
+            "Albania"
+          "11.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Tonga {checked=false,invalid=false}
+            "Tonga"
+          "10.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Jordan {checked=false,invalid=false}
+            "Jordan"
+          "9.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Sri Lanka {checked=false,invalid=false}
+            "Sri Lanka"
+          "9.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Georgia {checked=false,invalid=false}
+            "Georgia"
+          "9.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Philippines {checked=false,invalid=false}
+            "Philippines"
+          "9.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Kyrgyzstan {checked=false,invalid=false}
+            "Kyrgyzstan"
+          "9.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bhutan {checked=false,invalid=false}
+            "Bhutan"
+          "9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Tajikistan {checked=false,invalid=false}
+            "Tajikistan"
+          "8.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Upper-middle-income countries {checked=false,invalid=false}
+            "Upper-middle-income countries"
+          "8.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Cape Verde {checked=false,invalid=false}
+            "Cape Verde"
+          "8.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Mongolia {checked=false,invalid=false}
+            "Mongolia"
+          "8.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] North Macedonia {checked=false,invalid=false}
+            "North Macedonia"
+          "7.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Samoa {checked=false,invalid=false}
+            "Samoa"
+          "7.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Romania {checked=false,invalid=false}
+            "Romania"
+          "6.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Djibouti {checked=false,invalid=false}
+            "Djibouti"
+          "6.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Russia {checked=false,invalid=false}
+            "Russia"
+          "6.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Kazakhstan {checked=false,invalid=false}
+            "Kazakhstan"
+          "6.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Turkmenistan {checked=false,invalid=false}
+            "Turkmenistan"
+          "6.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Lebanon {checked=false,invalid=false}
+            "Lebanon"
+          "6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Montenegro {checked=false,invalid=false}
+            "Montenegro"
+          "5.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] East Asia and Pacific (WB) {checked=false,invalid=false}
+            "East Asia and Pacific"
+            " ("
+            "WB"
+            ")"
+          "5.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Rwanda {checked=false,invalid=false}
+            "Rwanda"
+          "5.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Serbia {checked=false,invalid=false}
+            "Serbia"
+          "5.5%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Armenia {checked=false,invalid=false}
+            "Armenia"
+          "5.3%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Belarus {checked=false,invalid=false}
+            "Belarus"
+          "4.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Trinidad and Tobago {checked=false,invalid=false}
+            "Trinidad and Tobago"
+          "4.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Libya {checked=false,invalid=false}
+            "Libya"
+          "4.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Fiji {checked=false,invalid=false}
+            "Fiji"
+          "4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Kosovo {checked=false,invalid=false}
+            "Kosovo"
+          "4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Algeria {checked=false,invalid=false}
+            "Algeria"
+          "3.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] South Africa {checked=false,invalid=false}
+            "South Africa"
+          "3.6%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Saudi Arabia {checked=false,invalid=false}
+            "Saudi Arabia"
+          "3.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Uzbekistan {checked=false,invalid=false}
+            "Uzbekistan"
+          "3.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] China {checked=false,invalid=false}
+            "China"
+          "2.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Tunisia {checked=false,invalid=false}
+            "Tunisia"
+          "2.4%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Maldives {checked=false,invalid=false}
+            "Maldives"
+          "2.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Eswatini {checked=false,invalid=false}
+            "Eswatini"
+          "1.9%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Tuvalu {checked=false,invalid=false}
+            "Tuvalu"
+          "1.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Qatar {checked=false,invalid=false}
+            "Qatar"
+          "1.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Israel {checked=false,invalid=false}
+            "Israel"
+          "0.8%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Denmark {checked=false,invalid=false}
+            "Denmark"
+          "0.7%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Lithuania {checked=false,invalid=false}
+            "Lithuania"
+          "0.2%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Belgium {checked=false,invalid=false}
+            "Belgium"
+          "0.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Finland {checked=false,invalid=false}
+            "Finland"
+          "0.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] North Korea {checked=false,invalid=false}
+            "North Korea"
+          "0.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Singapore {checked=false,invalid=false}
+            "Singapore"
+          "0.1%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Chile {checked=false,invalid=false}
+            "Chile"
+          "0%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Norway {checked=false,invalid=false}
+            "Norway"
+          "0%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] United Kingdom {checked=false,invalid=false}
+            "United Kingdom"
+          "0%"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Andorra {checked=false,invalid=false}
+            "Andorra"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Antigua and Barbuda {checked=false,invalid=false}
+            "Antigua and Barbuda"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Australia {checked=false,invalid=false}
+            "Australia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Austria {checked=false,invalid=false}
+            "Austria"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bahamas {checked=false,invalid=false}
+            "Bahamas"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bahrain {checked=false,invalid=false}
+            "Bahrain"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Barbados {checked=false,invalid=false}
+            "Barbados"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bosnia and Herzegovina {checked=false,invalid=false}
+            "Bosnia and Herzegovina"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Botswana {checked=false,invalid=false}
+            "Botswana"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Brazil {checked=false,invalid=false}
+            "Brazil"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Brunei {checked=false,invalid=false}
+            "Brunei"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Bulgaria {checked=false,invalid=false}
+            "Bulgaria"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Canada {checked=false,invalid=false}
+            "Canada"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Croatia {checked=false,invalid=false}
+            "Croatia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Cyprus {checked=false,invalid=false}
+            "Cyprus"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Czechia {checked=false,invalid=false}
+            "Czechia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Dominica {checked=false,invalid=false}
+            "Dominica"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Equatorial Guinea {checked=false,invalid=false}
+            "Equatorial Guinea"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Eritrea {checked=false,invalid=false}
+            "Eritrea"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Estonia {checked=false,invalid=false}
+            "Estonia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] France {checked=false,invalid=false}
+            "France"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] French Guiana {checked=false,invalid=false}
+            "French Guiana"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] French Southern Territories {checked=false,invalid=false}
+            "French Southern Territories"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Germany {checked=false,invalid=false}
+            "Germany"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Greece {checked=false,invalid=false}
+            "Greece"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Greenland {checked=false,invalid=false}
+            "Greenland"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Grenada {checked=false,invalid=false}
+            "Grenada"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Hungary {checked=false,invalid=false}
+            "Hungary"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Iceland {checked=false,invalid=false}
+            "Iceland"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Iran {checked=false,invalid=false}
+            "Iran"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Ireland {checked=false,invalid=false}
+            "Ireland"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Italy {checked=false,invalid=false}
+            "Italy"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Japan {checked=false,invalid=false}
+            "Japan"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Kuwait {checked=false,invalid=false}
+            "Kuwait"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Latvia {checked=false,invalid=false}
+            "Latvia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Liechtenstein {checked=false,invalid=false}
+            "Liechtenstein"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Luxembourg {checked=false,invalid=false}
+            "Luxembourg"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Malaysia {checked=false,invalid=false}
+            "Malaysia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Malta {checked=false,invalid=false}
+            "Malta"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Marshall Islands {checked=false,invalid=false}
+            "Marshall Islands"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Mauritius {checked=false,invalid=false}
+            "Mauritius"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Micronesia (country) {checked=false,invalid=false}
+            "Micronesia"
+            " ("
+            "country"
+            ")"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Moldova {checked=false,invalid=false}
+            "Moldova"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Monaco {checked=false,invalid=false}
+            "Monaco"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Namibia {checked=false,invalid=false}
+            "Namibia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Netherlands {checked=false,invalid=false}
+            "Netherlands"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] New Caledonia {checked=false,invalid=false}
+            "New Caledonia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] New Zealand {checked=false,invalid=false}
+            "New Zealand"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Nicaragua {checked=false,invalid=false}
+            "Nicaragua"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Niger {checked=false,invalid=false}
+            "Niger"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Oman {checked=false,invalid=false}
+            "Oman"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Palau {checked=false,invalid=false}
+            "Palau"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Panama {checked=false,invalid=false}
+            "Panama"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Poland {checked=false,invalid=false}
+            "Poland"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Portugal {checked=false,invalid=false}
+            "Portugal"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Puerto Rico {checked=false,invalid=false}
+            "Puerto Rico"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Saint Kitts and Nevis {checked=false,invalid=false}
+            "Saint Kitts and Nevis"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Saint Lucia {checked=false,invalid=false}
+            "Saint Lucia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Saint Vincent and the Grenadines {checked=false,invalid=false}
+            "Saint Vincent and the Grenadines"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] San Marino {checked=false,invalid=false}
+            "San Marino"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Seychelles {checked=false,invalid=false}
+            "Seychelles"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Slovakia {checked=false,invalid=false}
+            "Slovakia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Slovenia {checked=false,invalid=false}
+            "Slovenia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Somalia {checked=false,invalid=false}
+            "Somalia"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] South Korea {checked=false,invalid=false}
+            "South Korea"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] South Sudan {checked=false,invalid=false}
+            "South Sudan"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Spain {checked=false,invalid=false}
+            "Spain"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Sudan {checked=false,invalid=false}
+            "Sudan"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Sweden {checked=false,invalid=false}
+            "Sweden"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Switzerland {checked=false,invalid=false}
+            "Switzerland"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Syria {checked=false,invalid=false}
+            "Syria"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Taiwan {checked=false,invalid=false}
+            "Taiwan"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Ukraine {checked=false,invalid=false}
+            "Ukraine"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] United Arab Emirates {checked=false,invalid=false}
+            "United Arab Emirates"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] United States  {checked=false,invalid=false}
+            "United States"
+            " "
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Uruguay {checked=false,invalid=false}
+            "Uruguay"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Venezuela {checked=false,invalid=false}
+            "Venezuela"
+          "No data"
+        [listitem]  {level=1}
+          [LabelText]  
+            [checkbox] Western Sahara {checked=false,invalid=false}
+            "Western Sahara"
+          "No data"
+    [heading] What you should know about this indicator {level=2}
+      "What you should know about this indicator"
+    [group]  
+      [DisclosureTriangle] How is this data described by its producer? {expanded=False}
+        [heading] How is this data described by its producer? {level=4}
+          "How is this data described by its producer?"
+    "Source"
+    "UNICEF and The DHS Program (ICF), via World Bank (2026)"
+    " – "
+    [link] processed 
+      "processed"
+    " "
+    "by Our World in Data"
+    "Last updated"
+    "July 27, 2026"
+    "Next expected update"
+    "January 2027"
+    "Date range"
+    "1985–2025"
+    "Unit"
+    "% of women ages 20-24"
+    [heading] Sources and processing {level=2}
+      "Sources and processing"
+    [heading] This data is based on the following sources {level=3}
+      "This data is based on the following sources"
+    [group]  
+      [DisclosureTriangle] UNICEF and The DHS Program (ICF), via World Bank – World Development Indicators Copy to clipboard {expanded=False}
+        [heading] UNICEF and The DHS Program (ICF), via World Bank – World Development Indicators {level=4}
+          "UNICEF and The DHS Program (ICF), via World Bank – World Development Indicators"
+    [heading] How we process data at Our World in Data {level=3}
+      "How we process data at Our World in Data"
+    [paragraph]  
+      "All data and visualizations on Our World in Data rely on data sourced from one or several original data providers. Preparing this original data involves several processing steps. Depending on the data, this can include standardizing country names and world region definitions, converting units, calculating derived indicators such as per capita measures, as well as adding or adapting metadata such as the name or the description given to an indicator."
+    [paragraph]  
+      "At the link below you can find a detailed description of the structure of our data pipeline, including links to all the code used to prepare data across Our World in Data."
+    [link] Read about our data pipeline 
+      "Read about our data pipeline"
+    [heading] Reuse this work {level=2}
+      "Reuse this work"
+    [list]  
+      [listitem]  {level=1}
+        [ListMarker] •  
+        "All data produced by third-party providers and made available by Our World in Data are subject to the license terms from the original providers. Our work would not be possible without the data providers we rely on, so we ask you to always cite them appropriately (see below). This is crucial to allow data providers to continue doing their work, enhancing, maintaining and updating valuable data."
+      [listitem]  {level=1}
+        [ListMarker] •  
+        "All data, visualizations, and code produced by Our World in Data are completely open access under the"
+        " "
+        [link] Creative Commons BY license 
+          "Creative Commons BY license"
+        ". You have the permission to use, distribute, and reproduce these in any medium, provided the source and authors are credited."
+    [heading] Citations {level=3}
+      "Citations"
+    [heading] HOW TO CITE THIS PAGE {level=4}
+      "HOW TO CITE THIS PAGE"
+    [paragraph]  
+      "To cite this page overall, including any descriptions, FAQs or explanations of the data authored by Our World in Data, please use the following citation:"
+    [code]  
+      "“Data Page: Share of women who were married by age 18”. Our World in Data (2026). Data adapted from UNICEF and The DHS Program (ICF), via World Bank. Retrieved from "
+      [link] https://archive.ourworldindata.org/20261102-112946/grapher/women-married-by-age-18.html 
+        "https://archive.ourworldindata.org/20261102-112946/grapher/women-married-by-age-18.html"
+      " [online resource] (archived on November 2, 2026)."
+    [button] Copy to clipboard {invalid=false}
+    [heading] HOW TO CITE THIS DATA {level=4}
+      "HOW TO CITE THIS DATA"
+    "In-line citation"
+    "If you have limited space (e.g. in data visualizations), you can use this abbreviated in-line citation:"
+    [code]  
+      "UNICEF and The DHS Program (ICF), via World Bank (2026) – processed by Our World in Data"
+    [button] Copy to clipboard {invalid=false}
+    "Full citation"
+    [code]  
+      "UNICEF and The DHS Program (ICF), via World Bank (2026) – processed by Our World in Data. “Share of women who were married by age 18” [dataset]. UNICEF and The DHS Program (ICF), via World Bank, “World Development Indicators 129” [original data]. Retrieved November 27, 2026 from "
+      [link] https://archive.ourworldindata.org/20261102-112946/grapher/women-married-by-age-18.html 
+        "https://archive.ourworldindata.org/20261102-112946/grapher/women-married-by-age-18.html"
+      " (archived on November 2, 2026)."
+    [button] Copy to clipboard {invalid=false}
+    [heading] Download {level=3}
+      "Download"
+    [heading] QUICK DOWNLOAD {level=4}
+      "QUICK DOWNLOAD"
+    [paragraph]  
+      "Download the data shown in this chart as a ZIP file containing a CSV file, metadata in JSON format, and a README. The CSV file can be opened in Excel, Google Sheets, and other data analysis tools."
+    [link] Download full data Includes all entities and time points 
+      [image]  
+      [heading] Download full data {level=4}
+        "Download full data"
+      [paragraph]  
+        "Includes all entities and time points"
+    [link] Download displayed data Includes only the entities and time points currently visible in the chart 
+      [image]  
+      [heading] Download displayed data {level=4}
+        "Download displayed data"
+      [paragraph]  
+        "Includes only the entities and time points currently visible in the chart"
+    [heading] DATA API {level=4}
+      "DATA API"
+    [paragraph]  
+      "Use these URLs to programmatically access this chart's data and configure your requests with the options below."
+      " "
+      [link] Our documentation provides more information 
+        "Our documentation provides more information"
+      " "
+      "on how to use the API, and you can find a few code examples below."
+    [LabelText]  
+      [radio] Download full data, including all entities and time points {checked=true,invalid=false}
+      "Download full data, including all entities and time points"
+    [LabelText]  
+      [radio] Download only the currently selected data visible in the chart {checked=false,invalid=false}
+      "Download only the currently selected data visible in the chart"
+    [heading] Data URL (CSV format) {level=5}
+      "Data URL (CSV format)"
+    [code]  
+      "https://ourworldindata.org/grapher/women-married-by-age-18.csv?v=1&csvType=full&useColumnShortNames=false"
+    [button] Copy to clipboard {invalid=false}
+    [heading] Metadata URL (JSON format) {level=5}
+      "Metadata URL (JSON format)"
+    [code]  
+      "https://ourworldindata.org/grapher/women-married-by-age-18.metadata.json?v=1&csvType=full&useColumnShortNames=false"
+    [button] Copy to clipboard {invalid=false}
+    [group]  
+      [DisclosureTriangle] Code examples Examples of how to load this data into different data analysis tools. {expanded=False}
+        [heading] Code examples {level=4}
+          "Code examples"
+        [paragraph]  
+          "Examples of how to load this data into different data analysis tools."
+  [button] Subscribe {invalid=false}
+  [button] Feedback {invalid=false}
+  [heading] Our World in Data is free and accessible for everyone. {level=4}
+    "Our World in Data is free and accessible for everyone."
+  [paragraph]  
+    "Help us do this work by making a donation."
+  [link] Donate now 
+    "Donate now"
+  [contentinfo]  
+    [paragraph]  
+      "Our World in Data is a project of"
+      [link] Global Change Data Lab 
+        "Global Change Data Lab"
+      ", a nonprofit based in the UK (Reg. Charity No. 1186433). Our charts, articles, and data are licensed under"
+      [link] CC BY 
+        "CC BY"
+      ", unless stated otherwise. The source code for our tools and software is made publicly available for transparency and educational reference under a"
+      [link] custom license 
+        "custom license"
+      ". Re-use requires permission. Third-party materials, including some charts and data, are subject to third-party licenses. See our"
+      [link] FAQs 
+        "FAQs"
+      " for more details."
+    [link] Oxford Martin School logo 
+      [image] Oxford Martin School logo 
+    [link] University of Oxford logo 
+      [image] University of Oxford logo 
+    [link] Global Change Data Lab logo 
+      [image] Global Change Data Lab logo 
+    [link] Y Combinator logo 
+      [image] Y Combinator logo 
+    [heading] EXPLORE {level=5}
+      "EXPLORE"
+    [list]  
+      [listitem]  {level=1}
+        [link] Topics 
+          "Topics"
+      [listitem]  {level=1}
+        [link] Data 
+          "Data"
+      [listitem]  {level=1}
+        [link] Data Insights 
+          "Data Insights"
+    [heading] RESOURCES {level=5}
+      "RESOURCES"
+    [list]  
+      [listitem]  {level=1}
+        [link] Latest 
+          "Latest"
+      [listitem]  {level=1}
+        [link] SDG Tracker 
+          "SDG Tracker"
+      [listitem]  {level=1}
+        [link] Teaching with OWID 
+          "Teaching with OWID"
+    [heading] ABOUT {level=5}
+      "ABOUT"
+    [list]  
+      [listitem]  {level=1}
+        [link] About us 
+          "About us"
+      [listitem]  {level=1}
+        [link] Organization 
+          "Organization"
+      [listitem]  {level=1}
+        [link] Funding 
+          "Funding"
+      [listitem]  {level=1}
+        [link] Team 
+          "Team"
+      [listitem]  {level=1}
+        [link] Jobs 
+          "Jobs"
+      [listitem]  {level=1}
+        [link] FAQs 
+          "FAQs"
+    [heading] RSS FEEDS {level=5}
+      "RSS FEEDS"
+    [list]  
+      [listitem]  {level=1}
+        [link] Research & Writing 
+          "Research & Writing"
+      [listitem]  {level=1}
+        [link] Data Insights 
+          "Data Insights"
+    [heading] FOLLOW US {level=5}
+      "FOLLOW US"
+    [link]  
+    [link]  
+    [link]  
+    [link]  
+    [link]  
+    [link]  
+    [link]  
+    [link]  
+    [list]  
+      [listitem]  {level=1}
+        [link] Privacy policy 
+          "Privacy policy"
+      [listitem]  {level=1}
+        [link] Cookie notice 
+          "Cookie notice"
+      [listitem]  {level=1}
+        [link] Legal disclaimer 
+          "Legal disclaimer"
+      [listitem]  {level=1}
+        [link] Grapher license 
+          "Grapher license"
+      [listitem]  {level=1}
+        [link] Send feedback 
+          "Send feedback"
+  [heading] Cookies help us build a better website {level=2}
+    "Cookies help us build a better website"
+  [paragraph]  
+    "We are a "
+    [strong]  
+      "non-profit"
+    " that relies on reader"
+    " "
+    [link] donations 
+      "donations"
+    ". We never use ads on our website or sell user data."
+  [button] Reject optional cookies {invalid=false}
+    "Reject optional cookies"
+  [button] Accept optional cookies {invalid=false}
+    "Accept optional cookies"
+  [paragraph]  
+    "We use a small number of "
+    [strong]  
+      "cookies"
+    " "
+    "and similar technologies to"
+    " "
+    [strong]  
+      "make our website work"
+    ". Some of these are essential and can't be switched off. Other"
+    " "
+    [strong]  
+      "optional cookies"
+    " help us better understand "
+    [strong]  
+      "how our website is used"
+    " "
+    "— by accepting these, you can help us improve our publication for everyone. Read more in our"
+    " "
+    [link] Privacy Policy 
+      "Privacy Policy"
+    " or"
+    " "
+    [link] manage your cookie settings 
+      "manage your cookie settings"
+    "."
